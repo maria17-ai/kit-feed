@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 10:28">
+<yml_catalog date="2026-11-29 10:25">
 <shop>
 <name>ТД МК — обновление KIT</name><company>ТД МК</company><url>https://td-mk.ru/</url>
 <currencies><currency id="RUR" rate="1"/></currencies>
@@ -9483,7 +9483,7 @@ Marine Rocket Prime обеспечивает уверенное качество
 Пример:
 Гребной винт с шагом 500 мм (20 дюймов) при каждом полном обороте должен был бы передвигать судно на 0,5 м при условии отсутствия скольжения (то есть если бы винт ввинчивался в воду, как в твердую среду). Но поскольку винт отбрасывает воду назад, истинное перемещение судна будет меньше.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/grebnoy-vint-3x13x19-marine-rocket-prime-11614862.html</param>
-<quantity location="Основной склад">1</quantity><quantity location="Владивосток">6</quantity>
+<quantity location="Основной склад">2</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"11614863"' available="true">
 <name>Гребной винт 3x13-1/2x15, Marine Rocket Prime</name><price>7853</price><currencyId>RUR</currencyId>
@@ -16017,7 +16017,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="Диаметр посадки на вал" group="Размеры">3/4</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/rulevoe-koleso-00180773.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">9</quantity>
 </offer>
 <offer id='"00182573"' available="true">
 <name>Спиннер</name><price>1424</price><currencyId>RUR</currencyId>
@@ -17467,7 +17467,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Объём бака" group="Характеристики">119</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-mobilnyy-s-zapravochnym-pistoletom-119-l-00200000.html</param>
 <param name="Длина топливного шланга" group="Характеристики">3</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">12</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">11</quantity>
 </offer>
 <offer id='"00016490"' available="true">
 <name>Переходник топливный Honda (коннектор;металл), совместим с C14538</name><price>1457</price><currencyId>RUR</currencyId>
@@ -18878,7 +18878,7 @@ Evinrude (4-15 лс): B4R4, B6R4, BR9.8R4, B15R4.</param>
 <param name="Напряжение макс., DC" group="Характеристики">до 48</param>
 <param name="Режим AFD" group="Характеристики">нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/vyklyuchatel-massy-00200938.html</param>
-<quantity location="Основной склад">12</quantity><quantity location="Владивосток">13</quantity>
+<quantity location="Основной склад">12</quantity><quantity location="Владивосток">12</quantity>
 </offer>
 <offer id='"29520"' available="true">
 <name>Панель контроля заряда аккумулятора</name><price>1712</price><currencyId>RUR</currencyId>
@@ -19065,7 +19065,7 @@ Evinrude (4-15 лс): B4R4, B6R4, BR9.8R4, B15R4.</param>
 <param name="Предохранители" group="Установленные компоненты">2</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">24</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/panel-bortovogo-pitaniya-diodnaya-indikaciya-4-pereklyuchatelya-00110727.html</param>
-<quantity location="Основной склад">22</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">22</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00117712"' available="true">
 <name>Панель бортового питания 3 переключателя, автоматы</name><price>4750</price><currencyId>RUR</currencyId>
@@ -38206,7 +38206,7 @@ DF25A; 30A (с 2015 г.в.)</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12 (24*)</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">100</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ukazatel-davleniya-masla-0-5-bar-belyy-ciferblat-nerzhaveyuschiy-obodok-d-53-mm-00110479.html</param>
-<quantity location="Основной склад">10</quantity><quantity location="Владивосток">0</quantity>
+<quantity location="Основной склад">9</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00110482"' available="true">
 <name>Датчик давления масла 0-5 бар, аварийная сигнализация 0.8 бар, резьба 1/8, Marine Rocket</name><price>1460</price><currencyId>RUR</currencyId>
@@ -38228,7 +38228,7 @@ DF25A; 30A (с 2015 г.в.)</param>
 <param name="Сигнал (диапазон)" group="Характеристики">10-184 Ом</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/datchik-davleniya-masla-do-5-bar-avariynaya-signalizaciya-0-8-bar-rezba-1-8-00110482.html</param>
-<quantity location="Основной склад">13</quantity><quantity location="Владивосток">14</quantity>
+<quantity location="Основной склад">12</quantity><quantity location="Владивосток">14</quantity>
 </offer>
 <offer id='"00120901"' available="true">
 <name>Датчик давления масла 0-5 бар, аварийная сигнализация 0.8 бар, резьба 1/4, Marine Rocket</name><price>1460</price><currencyId>RUR</currencyId>
@@ -41131,7 +41131,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">100</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/chasy-kvarcevye-analogovyy-belyy-ciferblat-nerzhaveyuschiy-obodok-d-53-mm-00072851.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">1</quantity><quantity location="Владивосток">7</quantity>
 </offer>
 <offer id='"00072862"' available="true">
 <name>Счетчик моточасов цифровой 0-99999, 9 ч., черный циферблат, нержавеющий ободок, д. 52 мм, Marine Rocket</name><price>2661</price><currencyId>RUR</currencyId>
@@ -41901,7 +41901,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="Крепежные размеры" group="Характеристики">5&quot; x 5&quot; и 5&quot; x 12&quot;</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/stoyka-reguliruemaya-s-pnevmocilindrom-vysota-330-457-mm-diametr-73-mm-diametr-osnovaniya-230-mm-00177102.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00177104"' available="true">
 <name>Стойка демонтируемая для сидений, высота 280 мм, диаметр 60 мм, диаметр основания 230 мм</name><price>7828</price><currencyId>RUR</currencyId>
@@ -42127,7 +42127,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="Крепежные размеры" group="Характеристики">5&quot; х 5&quot;</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/osnovanie-pod-sidene-vraschayuscheesya-analog-c12561-marine-rocket-00181344.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">562</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">561</quantity>
 </offer>
 <offer id='"00182256"' available="true">
 <name>Основание под сиденье, вращающееся с возвратным механизмом</name><price>1008</price><currencyId>RUR</currencyId>
@@ -46133,7 +46133,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 5.49. Те
 <param name="Тип/аналог" group="Характеристики">C8</param>
 <param name="Диаметр  резьбы" group="Характеристики">10-32 UNF (4.826 мм)</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/tros-distancionnogo-upravleniya-c8-14ft-marine-rocket-00171027.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">14</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">12</quantity>
 </offer>
 <offer id='"00171028"' available="true">
 <name>Трос дистанционного управления C8-15FT, Marine Rocket</name><price>2899</price><currencyId>RUR</currencyId>
@@ -48727,7 +48727,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 5.49. Те
 <param name="2-тактные моторы" group="Характеристики">25J, 30D</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/komplekt-podklyucheniya-du-6j8-48501-03-00-pbd-11542416.html</param>
-<quantity location="Основной склад">2</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">3</quantity><quantity location="Владивосток">3</quantity>
 </offer>
 <offer id='"00041459"' available="true">
 <name>Люк смотровой 400 х 328 мм</name><price>4601</price><currencyId>RUR</currencyId>
@@ -53815,7 +53815,7 @@ WEM1233A_MR
 <param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
 <param name="Дальность света, мили" group="Характеристики">2</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ogni-hodovye-svetodiodnye-komplekt-nerzhaveyuschiy-korpus-10-30-v-00200087.html</param>
-<quantity location="Основной склад">7</quantity><quantity location="Владивосток">0</quantity>
+<quantity location="Основной склад">6</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00200088"' available="true">
 <name>Огни ходовые светодиодные, комплект, нержавеющий корпус, 12 В</name><price>2732</price><currencyId>RUR</currencyId>
@@ -73914,7 +73914,7 @@ Yamaha все модели от 50 до 300 л.с. Материал: алюми�
 <param name="Страна производителя" group="Информация о производителе">США</param>
 <param name="Длина антенны" group="Характеристики">500</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/antenna-vynosnaya-boss-mrant12w-00177580.html</param>
-<quantity location="Основной склад">49</quantity><quantity location="Владивосток">26</quantity>
+<quantity location="Основной склад">49</quantity><quantity location="Владивосток">25</quantity>
 </offer>
 <offer id='"11327715"' available="true">
 <name>Пластина Yamaha</name><price>1211</price><currencyId>RUR</currencyId>
@@ -86523,7 +86523,7 @@ F1K-U2663-01-00</param>
 174009865
 17400-9865</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/remkomplekt-pompy-suzuki-dt4-5-omax-00165563.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00165564"' available="true">
 <name>Ремкомплект помпы Suzuki DF4-6, Omax</name><price>1023</price><currencyId>RUR</currencyId>
@@ -102704,7 +102704,7 @@ Yamaha: 9.9F, 9.9, 15F - 1P1r = 1 искра на 1 оборот. Материа
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="Крепежные размеры" group="Характеристики">5&quot; х 5&quot;</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/stoyka-dlya-sideniy-waverider-reguliruemaya-340-450-mm-00176294.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">9</quantity>
+<quantity location="Основной склад">1</quantity><quantity location="Владивосток">9</quantity>
 </offer>
 <offer id='"00189568"' available="true">
 <name>Крепление сиденья к стойке 60 мм, Marine Rocket</name><price>5889</price><currencyId>RUR</currencyId>
@@ -105156,7 +105156,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Конта�
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Крепежные размеры" group="Характеристики">5&quot; х 5&quot;</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/sidene-pro-stand-up-obivka-vinil-cvet-siniy-00199836.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00199839"' available="true">
 <name>Кресло с болстером Stingray, обивка винил, цвет черный/серый</name><price>26710</price><currencyId>RUR</currencyId>
@@ -106232,7 +106232,7 @@ Marine Rocket: MR9.9PRO (326 см³); MR9.9FFES PRO (326 см³)</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">до 48</param>
 <param name="Ток максимальный (12 В)" group="Характеристики">80</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/klemma-shtift-dvoynaya-m6-krasnaya-00197879.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">29</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">28</quantity>
 </offer>
 <offer id='"00197899"' available="true">
 <name>Клемма-штифт двойная, M6, черная/черная</name><price>1</price><currencyId>RUR</currencyId>
@@ -106249,7 +106249,7 @@ Marine Rocket: MR9.9PRO (326 см³); MR9.9FFES PRO (326 см³)</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">до 48</param>
 <param name="Ток максимальный (12 В)" group="Характеристики">80</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/klemma-shtift-dvoynaya-m6-chernaya-00197899.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">29</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">28</quantity>
 </offer>
 <offer id='"11624400"' available="true">
 <name>Клемма-штифт одинарная, M10, черная/красная (упаковка из 10 шт.)</name><price>5800</price><currencyId>RUR</currencyId>
@@ -106822,34 +106822,11 @@ Marine Rocket Prime обеспечивает уверенное качество
 <offer id='"00172482"' available="true">
 <name>Морская акустика BOSS MR60W</name><price>6925</price><currencyId>RUR</currencyId>
 <categoryId>264</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fakustika-boss-mr60w_685798.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Boss Audio</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18145482/9njrqb22bqbmql5cstwlj7pz528dgbmg/orig</picture>
 <model>&quot;00172482&quot;</model>
 <description>Морская акустика BOSS MR60W. Примечание: Комплект из двух колонок. Глубина выреза: 62. Бренд: Boss Audio. Производитель: Boss Audio Systems. Страна производителя: США. Страна производства: Китай. Размер динамика: 165. Модель: MR60. Диапазон частот: 80 Гц - 20. Чувствительность: 90. Сопротивление: 4. Количество динамиков: 2. Размер динамиков: 6.5. Подсветка: нет. Мощность максимальная, 4 Ом: 2х100. Цвет акустики: белый. Вес: 2110 г</description>
 <param name="articul">&quot;00172482&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/akustika-boss-mr60w_685797.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/akustika-boss-mr60w_685796.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/akustika-boss-mr60w_683764.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/akustika-boss-mr60w_683765.jpg</param>
-<param name="Примечание" group="Примечание">Комплект из двух колонок.</param>
-<param name="Глубина выреза" group="Размеры и вес">62</param>
-<param name="Бренд" group="Информация о производителе">Boss Audio</param>
-<param name="Производитель" group="Информация о производителе">Boss Audio Systems</param>
-<param name="Страна производителя" group="Информация о производителе">США</param>
-<param name="Страна производства" group="Информация о производителе">Китай</param>
-<param name="Размер динамика" group="Размеры и вес">165</param>
-<param name="Модель" group="Акустика (динамики)">MR60</param>
-<param name="Диапазон частот" group="Акустика (динамики)">80 Гц - 20</param>
-<param name="Чувствительность" group="Акустика (динамики)">90</param>
-<param name="Сопротивление" group="Акустика (динамики)">4</param>
-<param name="Количество динамиков" group="Акустика (динамики)">2</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">4</param>
-<param name="Размер динамиков" group="Акустика (динамики)">6.5</param>
-<param name="Подсветка" group="Акустика (динамики)">нет</param>
-<param name="Мощность максимальная, 4 Ом" group="Акустика (динамики)">2х100</param>
-<param name="Цвет акустики" group="Акустика (динамики)">белый</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/akustika-boss-mr60w-00172482.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00174314"' available="true">
 <name>Морская акустика BOSS MR62W</name><price>25000</price><currencyId>RUR</currencyId>
@@ -141624,7 +141601,7 @@ M30A4</param>
 940103-0800 шайбы (2шт)</param>
 <param name="2-тактные моторы" group="Характеристики">M25C3, M30A4</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/komplekt-podklyucheniya-distancionnogo-upravleniya-tohatsu-m25c3-30a4-omax-00159153.html</param>
-<quantity location="Основной склад">6</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">6</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00157179"' available="true">
 <name>Пружина храповика Yamaha 40, Omax</name><price>106</price><currencyId>RUR</currencyId>
@@ -148515,7 +148492,7 @@ Yamaha: 63-43118-01-4D, 6343118014D, 663-43118-00-4D, 663-43118-01-00, 663-43118
 09306-10011
 093061001
 09306-1001</param>
-<quantity location="Основной склад">1</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"11032893"' available="true">
 <name>Штанга упорная струбцины Suzuki DF4-15/DT9.9-15 (6.5x10.5x104)</name><price>584</price><currencyId>RUR</currencyId>
@@ -155766,7 +155743,7 @@ DF2 - c 2012. Бренд: Suzuki. Производитель: Suzuki. Стран
 <offer id='"00008552"' available="true">
 <name>Уплотнение трубки охлаждения Suzuki DF4-6/DT3.5-8, нижнее</name><price>437</price><currencyId>RUR</currencyId>
 <categoryId>217</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fvtulka-vodyanoy-pompy-suzuki_640026.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20341920/6l5jbk2njfbk84t4drbcb9kxc82fsggc/orig</picture>
 <vendor>Suzuki</vendor>
 <model>&quot;00008552&quot;</model>
 <description>Уплотнение трубки охлаждения Suzuki DF4-6/DT3.5-8, нижнее. Бренд: Suzuki. Производитель: Suzuki. Страна производителя: Япония. Каталожный номер: 1741598501
@@ -155774,14 +155751,7 @@ DF2 - c 2012. Бренд: Suzuki. Производитель: Suzuki. Стран
 174159850
 17415-9850. Вес: 20 г</description>
 <param name="articul">&quot;00008552&quot;</param>
-<param name="Бренд" group="Информация о производителе">Suzuki</param>
-<param name="Производитель" group="Информация о производителе">Suzuki</param>
-<param name="Страна производителя" group="Информация о производителе">Япония</param>
-<param name="Каталожный номер" group="Номера в каталоге">1741598501
-17415-98501
-174159850
-17415-9850</param>
-<quantity location="Основной склад">1</quantity><quantity location="Владивосток">0</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00008500"' available="true">
 <name>Уплотнение обоймы гребного вала Suzuki DT2-8</name><price>349</price><currencyId>RUR</currencyId>
@@ -162678,40 +162648,12 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <offer id='"11589492"' available="true">
 <name>Морской сабвуфер RGB 10 NXL-10SUBLD/BW, DS18</name><price>66484</price><currencyId>RUR</currencyId>
 <categoryId>262</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fmorskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18_825811_3501582874.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/klkg2vdnkmffvznxwxfbbqtd6rcbxmwz/orig</picture>
 <vendor>DS18</vendor>
 <model>&quot;11589492&quot;</model>
 <description>Морской сабвуфер RGB 10&quot; NXL-10SUBLD/BW, DS18. Цвет: белый. Модель: NXL-10SUBLD/W. Диапазон частот: 35 Гц - 1.2. Степень защиты IP: 65. Корпус: пластик. Сопротивление: 4. Бренд: DS18. Производитель: DS18. Страна производителя: США. Чувствительность: 87. Bluetooth: нет. Размеры (мм): 347х340х320. RGB - подсветка: есть. Пульт д/у: нет. Размер динамиков: 10. Мощность выходная RMS, 4 Ом: 350. Количество динамиков: 1. Встроенный усилитель: нет. Решетка (гриль): нержавеющая сталь. Корзина: композит. Диффузор: полипропилен. Магнит: феррит. Мощность максимальная, 4 Ом: 700. Вес: 3000 г</description>
 <param name="articul">&quot;11589492&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/morskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18_825811_4174572593.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/morskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18_825811_426806943.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/morskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18_825811_2705065009.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/morskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18_825811_4069537246.jpg</param>
-<param name="Цвет" group="Характеристики">белый</param>
-<param name="Модель" group="Характеристики">NXL-10SUBLD/W</param>
-<param name="Диапазон частот" group="Характеристики">35 Гц - 1.2</param>
-<param name="Степень защиты IP" group="Характеристики">65</param>
-<param name="Корпус" group="Материал изделия">пластик</param>
-<param name="Сопротивление" group="Характеристики">4</param>
-<param name="Бренд" group="Информация о производителе">DS18</param>
-<param name="Производитель" group="Информация о производителе">DS18</param>
-<param name="Страна производителя" group="Информация о производителе">США</param>
-<param name="Чувствительность" group="Характеристики">87</param>
-<param name="Bluetooth" group="Характеристики">нет</param>
-<param name="Размеры (мм)" group="Размеры и вес">347х340х320</param>
-<param name="RGB - подсветка" group="Характеристики">есть</param>
-<param name="Пульт д/у" group="Характеристики">нет</param>
-<param name="Размер динамиков" group="Характеристики">10</param>
-<param name="Мощность выходная RMS, 4 Ом" group="Характеристики">350</param>
-<param name="Количество динамиков" group="Характеристики">1</param>
-<param name="Встроенный усилитель" group="Характеристики">нет</param>
-<param name="Решетка (гриль)" group="Материал изделия">нержавеющая сталь</param>
-<param name="Корзина" group="Материал изделия">композит</param>
-<param name="Диффузор" group="Материал изделия">полипропилен</param>
-<param name="Магнит" group="Материал изделия">феррит</param>
-<param name="Мощность максимальная, 4 Ом" group="Характеристики">700</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/morskoy-sabvufer-rgb-10-nxl-10subld-bw-ds18-11589492.html</param>
-<quantity location="Основной склад">1</quantity><quantity location="Владивосток">0</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11589491"' available="true">
 <name>Морской сабвуфер RGB 10 NXL-10SUBLD/BK, DS18</name><price>49222</price><currencyId>RUR</currencyId>
@@ -162828,7 +162770,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Мощность максимальная, 4 Ом" group="Акустика (динамики)">90</param>
 <param name="Цвет акустики" group="Акустика (динамики)">черный</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/morskaya-akustika-mrl-65b-marine-rocket-00202106.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">79</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">77</quantity>
 </offer>
 <offer id='"00202105"' available="true">
 <name>Морская акустика MRL-65W, Marine Rocket</name><price>3738</price><currencyId>RUR</currencyId>
@@ -163183,7 +163125,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Количество выходных каналов" group="Головное устройство">4</param>
 <param name="Мощность максимальная" group="Головное устройство">4х75</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/morskaya-magnitola-mrh-350-marine-rocket-00201187.html</param>
-<quantity location="Основной склад">20</quantity><quantity location="Владивосток">26</quantity>
+<quantity location="Основной склад">20</quantity><quantity location="Владивосток">25</quantity>
 </offer>
 <offer id='"11541933"' available="true">
 <name>Магнитола BOSS 6,75 MRCP9685A</name><price>47296</price><currencyId>RUR</currencyId>
@@ -163286,7 +163228,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Количество выходных каналов" group="Головное устройство">4</param>
 <param name="Мощность максимальная" group="Головное устройство">4х60</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/audiosistema-boss-mgv550b-00180602.html</param>
-<quantity location="Основной склад">10</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">10</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00177574"' available="true">
 <name>Морская магнитола 1DIN BOSS MR500UAB</name><price>11603</price><currencyId>RUR</currencyId>
@@ -163639,7 +163581,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Рабочее напряжение, DC" group="Характеристики">до 48</param>
 <param name="Ток максимальный (12 В)" group="Характеристики">150</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/klemma-shtift-odinarnaya-m10-krasnaya-00197890.html</param>
-<quantity location="Основной склад">10</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">9</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00179464"' available="true">
 <name>Клемма-штифт одинарная, M6, черная/черная</name><price>362</price><currencyId>RUR</currencyId>
@@ -167184,7 +167126,7 @@ Mercury все модели от 50 до 300 V6  л.с.</param>
 <param name="Важно!" group="Примечание">Производитель оставляет за собой право на внесение изменений в конструктивные особенности товара, его комплектацию и дизайн.
 Пожалуйста, перед совершением покупки сверяйте характеристики интересующего вас товара, в том числе и информацию о наличии данной позиции.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podrulivayuschee-ustroystvo-quick-d110mm-25kgf-12v-tcd2042-tcdex06-tnl-750mm-00182173.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00181712"' available="true">
 <name>Подруливающее устройство Quick, D140mm, 40KGF, 12 В, (TCD2042 - TCDEX06 - CARTER -2 FUSES)</name><price>180574</price><currencyId>RUR</currencyId>
@@ -168153,7 +168095,7 @@ BF 60А 2010 г. - наст. время</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="Моторы" group="Применимость">Suzuki</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ustanovochnyy-komplekt-dlya-vinta-suzuki-40-65-marine-rocket-prime-11650268.html</param>
-<quantity location="Основной склад">6</quantity><quantity location="Владивосток">9</quantity>
+<quantity location="Основной склад">6</quantity><quantity location="Владивосток">10</quantity>
 </offer>
 <offer id='"11650266"' available="true">
 <name>Установочный комплект для винта Yamaha 50-90, Marine Rocket Prime</name><price>2613</price><currencyId>RUR</currencyId>
@@ -168361,7 +168303,7 @@ BF 60А 2010 г. - наст. время</param>
 <param name="Мощность выходная, мост 2 Ом" group="Характеристики">-</param>
 <param name="Количество выходных каналов" group="Характеристики">4</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru//morskoy-usilitel-boss-mpd380-4-4-kanala-380w-00196328.html</param>
-<quantity location="Основной склад">6</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">6</quantity><quantity location="Владивосток">3</quantity>
 </offer>
 <offer id='"11589275"' available="true">
 <name>5-ти канальный морской усилитель 4 x 150W и 1 x 600W NXL-X1200.5D, DS18</name><price>53612</price><currencyId>RUR</currencyId>
@@ -198467,7 +198409,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Объём бака" group="Характеристики">130</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-mobilnyy-s-zapravochnym-pistoletom-130-l-00202690.html</param>
 <param name="Длина топливного шланга" group="Характеристики">3</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
 </offer>
 <offer id='"00202147"' available="true">
 <name>Бак топливный SOGLIOLA 75 л стационарный, Nuova Rade</name><price>16516</price><currencyId>RUR</currencyId>
@@ -199205,7 +199147,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Перенос рычага на другую сторону" group="Характеристики">нет</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">6</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/distancionnoe-upravlenie-levyy-bort-tyanet-gaz-5-m-analog-yamaha-701-00075791.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">32</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">31</quantity>
 </offer>
 <offer id='"00026366"' available="true">
 <name>Дистанционное управление однорычажное</name><price>15649</price><currencyId>RUR</currencyId>
