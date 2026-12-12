@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 18:12">
+<yml_catalog date="2026-12-12 16:55">
 <shop>
 <name>ТД МК — обновление KIT</name><company>ТД МК</company><url>https://td-mk.ru/</url>
 <currencies><currency id="RUR" rate="1"/></currencies>
@@ -18099,7 +18099,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Объём бака" group="Характеристики">119</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-mobilnyy-s-zapravochnym-pistoletom-119-l-00200000.html</param>
 <param name="Длина топливного шланга" group="Характеристики">3</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">8</quantity>
 </offer>
 <offer id='"00016490"' available="true">
 <name>Переходник топливный Honda (коннектор;металл), совместим с C14538</name><price>1457</price><currencyId>RUR</currencyId>
@@ -29554,7 +29554,7 @@ Kohler: 359771</param>
 <param name="Длина веревки" group="Характеристики">1.2</param>
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
 </offer>
 <offer id='"00142652"' available="true">
 <name>Шнур полипропиленовый плетеный d 8 мм, L 30 м</name><price>658</price><currencyId>RUR</currencyId>
@@ -31375,7 +31375,7 @@ Mercury/Mariner ME40EO TMC, ME50EO TM</param>
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/golovka-ventilyacionnaya-toplivnogo-baka-16mm-marine-rocket-00196876.html</param>
-<quantity location="Основной склад">13</quantity><quantity location="Владивосток">55</quantity>
+<quantity location="Основной склад">13</quantity><quantity location="Владивосток">54</quantity>
 </offer>
 <offer id='"00196878"' available="true">
 <name>Головка вентиляционная топливного бака 16 мм, Marine Rocket</name><price>1677</price><currencyId>RUR</currencyId>
@@ -65299,7 +65299,7 @@ MR20FH</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
 <param name="Угол освещения" group="Характеристики">10</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podvodnyy-ogon-belyy-svet-9-4w-marine-rocket-00201261.html</param>
-<quantity location="Основной склад">6</quantity><quantity location="Владивосток">12</quantity>
+<quantity location="Основной склад">4</quantity><quantity location="Владивосток">12</quantity>
 </offer>
 <offer id='"00201260"' available="true">
 <name>Подводный огонь IHC54, голубой свет, 3.3w, Marine Rocket</name><price>2847</price><currencyId>RUR</currencyId>
@@ -106348,19 +106348,11 @@ Marine Rocket: MR9.9PRO (326 см³); MR9.9FFES PRO (326 см³)</param>
 <offer id='"11537028"' available="true">
 <name>Клемма-штифт одинарная, M8, черная/черная (упаковка из 25 шт.)</name><price>10921</price><currencyId>RUR</currencyId>
 <categoryId>274</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fklemma-shtift-odinarnaya-m8-chernaya-chernaya-upakovka-iz-25-sht_769159_4044505431.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Marine Rocket</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/27cn9p7dv467w7vhclb4gkfzc92qkrxn/orig</picture>
 <model>&quot;11537028&quot;</model>
 <description>Вес: 750 г</description>
 <param name="articul">&quot;11537028&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/klemma-shtift-odinarnaya-m8-chernaya-upakovka-iz-25-sht_769159_3082324669.jpg</param>
-<param name="Резьба штифта" group="Размеры и вес">М8</param>
-<param name="Бренд" group="Информация о производителе">Marine Rocket</param>
-<param name="Страна производителя" group="Информация о производителе">Китай</param>
-<param name="Страна производства" group="Информация о производителе">Китай</param>
-<param name="Рабочее напряжение, DC" group="Характеристики">до 48</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/klemma-shtift-odinarnaya-m8-chernaya-upakovka-iz-25-sht-11537028.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00197879"' available="true">
 <name>Клемма-штифт двойная, M6, красная/красная</name><price>1</price><currencyId>RUR</currencyId>
@@ -143243,20 +143235,13 @@ SP-C1. Бренд: Recmar. Производитель: Recmar. Страна пр
 <offer id='"00146021"' available="true">
 <name>Гофра тяги переключения скоростей Yamaha 9.9-15/30, Omax</name><price>194</price><currencyId>RUR</currencyId>
 <categoryId>87</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fgofra-tyagi-pereklyucheniya-skorostey-yamaha-9-9-15-30-omax_651759.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20459843/f9plnmxv62k2vm55m7sbwdtrxcpsqftt/orig</picture>
 <vendor>Omax</vendor>
 <model>&quot;00146021&quot;</model>
 <description>Гофра тяги переключения скоростей Yamaha 9.9-15/30, Omax. Бренд: Omax. Производитель: Omax. Страна производителя: Тайвань. Страна производства: Тайвань. Каталожный номер: 682441470000
 682-44147-00-00. Вес: 30 г</description>
 <param name="articul">&quot;00146021&quot;</param>
-<param name="Бренд" group="Информация о производителе">Omax</param>
-<param name="Производитель" group="Информация о производителе">Omax</param>
-<param name="Страна производителя" group="Информация о производителе">Тайвань</param>
-<param name="Страна производства" group="Информация о производителе">Тайвань</param>
-<param name="Каталожный номер" group="Номера в каталоге">682441470000
-682-44147-00-00</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gofra-tyagi-pereklyucheniya-skorostey-yamaha-9-9-15-30-omax-00146021.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00146020"' available="true">
 <name>Гофра тяги переключения скоростей Yamaha 40J, Omax</name><price>171</price><currencyId>RUR</currencyId>
@@ -162741,7 +162726,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Мощность максимальная, 4 Ом" group="Акустика (динамики)">90</param>
 <param name="Цвет акустики" group="Акустика (динамики)">черный</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/morskaya-akustika-mrl-65b-marine-rocket-00202106.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">69</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">68</quantity>
 </offer>
 <offer id='"00202105"' available="true">
 <name>Морская акустика MRL-65W, Marine Rocket</name><price>3738</price><currencyId>RUR</currencyId>
@@ -164799,7 +164784,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Страна производителя" group="Информация о производителе">США</param>
 <param name="Длина резьбовой части" group="Размеры и вес">35</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/komplektov-boltov-dlya-ustanovki-podemnika-na-kater-00178769.html</param>
-<quantity location="Основной склад">1</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">2</quantity><quantity location="Владивосток">5</quantity>
 </offer>
 <offer id='"00174176"' available="true">
 <name>Указатель высоты подъема лифтов, Standard, черный, нерж. Bob&amp;apos;s</name><price>40776</price><currencyId>RUR</currencyId>
@@ -166308,7 +166293,7 @@ Mercury все модели от 50 до 300 V6  л.с.</param>
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Длина антенны" group="Характеристики">375</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/antenna-vynosnaya-belaya-marine-rocket-00202103.html</param>
-<quantity location="Основной склад">21</quantity><quantity location="Владивосток">30</quantity>
+<quantity location="Основной склад">21</quantity><quantity location="Владивосток">29</quantity>
 </offer>
 <offer id='"00177581"' available="true">
 <name>Антенна выносная BOSS MRANT10</name><price>417</price><currencyId>RUR</currencyId>
@@ -168885,7 +168870,7 @@ BF 60А 2010 г. - наст. время</param>
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Крепежные размеры" group="Характеристики">5&quot; x 12&quot;</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kreslo-skladnoe-myagkoe-fish-pro-cvet-seryy-siniy-00199834.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">16</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">15</quantity>
 </offer>
 <offer id='"00199749"' available="true">
 <name>Кресло мягкое складное, обивка винил, цвет серый/угольный, Marine Rocket</name><price>4123</price><currencyId>RUR</currencyId>
@@ -171785,7 +171770,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Дальность света, мили" group="Характеристики">1</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ogon-hodovoy-svetodiodnyy-krasnyy-00182563.html</param>
-<quantity location="Основной склад">44</quantity><quantity location="Владивосток">8</quantity>
+<quantity location="Основной склад">43</quantity><quantity location="Владивосток">8</quantity>
 </offer>
 <offer id='"00182562"' available="true">
 <name>Огонь ходовой светодиодный, зеленый</name><price>1014</price><currencyId>RUR</currencyId>
@@ -171813,7 +171798,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ogon-hodovoy-svetodiodnyy-zelenyy-00182562.html</param>
-<quantity location="Основной склад">46</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">45</quantity><quantity location="Владивосток">7</quantity>
 </offer>
 <offer id='"00182533"' available="true">
 <name>Огни ходовые врезные светодиодные, нержавеющий корпус</name><price>2776</price><currencyId>RUR</currencyId>
@@ -176035,7 +176020,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podstakannik-skladnoy-seryy-00178235.html</param>
-<quantity location="Основной склад">11</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">13</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00090755"' available="true">
 <name>Держатель емкости 85 мм пластмасса</name><price>181</price><currencyId>RUR</currencyId>
@@ -176763,7 +176748,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 (аналог 08Х18Н10) и AISI 430 (улучшенный аналог стали 08Х17) Сталь AISI 304 является немагнитной аустенитный класс), AISI 430 – магнитной (ферритный класс).</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/nakonechnik-dlya-ramy-tenta-1-25-4-mm-marine-rocket-00183927.html</param>
-<quantity location="Основной склад">26</quantity><quantity location="Владивосток">84</quantity>
+<quantity location="Основной склад">26</quantity><quantity location="Владивосток">80</quantity>
 </offer>
 <offer id='"00174006"' available="true">
 <name>Наконечник для рамы тента 7/8 (22,2 мм), Marine Rocket</name><price>483</price><currencyId>RUR</currencyId>
@@ -186020,7 +186005,7 @@ MR01061147</param>
 <param name="Производитель" group="Информация о производителе">ИП Смирнова</param>
 <param name="Страна производителя" group="Информация о производителе">Россия</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">16</param>
-<quantity location="Основной склад">8</quantity><quantity location="Владивосток">16</quantity>
+<quantity location="Основной склад">9</quantity><quantity location="Владивосток">16</quantity>
 </offer>
 <offer id='"11595362"' available="true">
 <name>Фильтр масляный Mercury 75-150, Recmar</name><price>566</price><currencyId>RUR</currencyId>
@@ -187919,7 +187904,7 @@ Yamaha: 61N-24563-00, 61N-24563-10, 61N-24563-10-00, 61N-2456310-00, 61N2456300,
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="Диаметр крепежного отверстия" group="Характеристики">5</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ru/petlya-127h41h2-mm-nerzhaveyuschaya-00178222.html</param>
-<quantity location="Основной склад">51</quantity><quantity location="Владивосток">22</quantity>
+<quantity location="Основной склад">5</quantity><quantity location="Владивосток">22</quantity>
 </offer>
 <offer id='"00082522"' available="true">
 <name>Петля пластиковая 78х38 мм</name><price>84</price><currencyId>RUR</currencyId>
@@ -190116,7 +190101,7 @@ XX - 762 мм. Серия: Medium. Обслуживание: Через 10 ча�
 <param name="Производитель" group="Информация о производителе">ИП Смирнова</param>
 <param name="Страна производителя" group="Информация о производителе">Россия</param>
 <param name="Сердечник" group="Характеристики">полипропиленовая нить</param>
-<quantity location="Основной склад">8</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">9</quantity><quantity location="Владивосток">5</quantity>
 </offer>
 <offer id='"00142651"' available="true">
 <name>Шнур полипропиленовый плетеный d 8 мм, L 20 м</name><price>445</price><currencyId>RUR</currencyId>
@@ -195146,7 +195131,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Диаметр веретена багра" group="Характеристики">25</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/derzhatel-vesla-bagra-25-mm-00088004.html</param>
-<quantity location="Основной склад">149</quantity><quantity location="Владивосток">99</quantity>
+<quantity location="Основной склад">150</quantity><quantity location="Владивосток">99</quantity>
 </offer>
 <offer id='"00195879"' available="true">
 <name>Трап телескопический, 4 ступени Marine Rocket</name><price>13838</price><currencyId>RUR</currencyId>
@@ -195880,7 +195865,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">50</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/razem-usb-5v-3-1a-00091626.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">61</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">60</quantity>
 </offer>
 <offer id='"00120420"' available="true">
 <name>Розетка для подключения съемных топовых огней</name><price>1004</price><currencyId>RUR</currencyId>
@@ -208055,7 +208040,7 @@ Marine Rocket Prime обеспечивает уверенное качество
 Пример:
 Гребной винт с шагом 500 мм (20 дюймов) при каждом полном обороте должен был бы передвигать судно на 0,5 м при условии отсутствия скольжения (то есть если бы винт ввинчивался в воду, как в твердую среду). Но поскольку винт отбрасывает воду назад, истинное перемещение судна будет меньше.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/grebnoy-vint-3x14x21-marine-rocket-prime-11614892.html</param>
-<quantity location="Основной склад">11</quantity><quantity location="Владивосток">19</quantity>
+<quantity location="Основной склад">12</quantity><quantity location="Владивосток">19</quantity>
 </offer>
 <offer id='"11614888"' available="true">
 <name>Гребной винт 3x15 1/2x22.5R, Marine Rocket Prime</name><price>49189</price><currencyId>RUR</currencyId>
@@ -210993,7 +210978,7 @@ THICK - толстые лопасти. Материал: алюминий. Ко�
 <param name="Производитель" group="Информация о производителе">Easterner</param>
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/derzhatel-dlya-5-ti-udilisch-00201684.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">18</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">19</quantity>
 </offer>
 <offer id='"00200121"' available="true">
 <name>Крепление держателя спиннинга универсальное черное</name><price>689</price><currencyId>RUR</currencyId>
