@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 16:55">
+<yml_catalog date="2026-12-13 16:00">
 <shop>
 <name>ТД МК — обновление KIT</name><company>ТД МК</company><url>https://td-mk.ru/</url>
 <currencies><currency id="RUR" rate="1"/></currencies>
@@ -17253,7 +17253,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Цвет/расцветка" group="Характеристики">оранжевый</param>
 <param name="Рекомендуемый вес, до" group="Характеристики">100</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<quantity location="Основной склад">3</quantity><quantity location="Владивосток">14</quantity>
+<quantity location="Основной склад">2</quantity><quantity location="Владивосток">14</quantity>
 </offer>
 <offer id='"00183419"' available="true">
 <name>Жилет спасательный COMFORT DOCKER (Докер)120 кг</name><price>2808</price><currencyId>RUR</currencyId>
@@ -17274,7 +17274,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Цвет/расцветка" group="Характеристики">оранжевый</param>
 <param name="Рекомендуемый вес, до" group="Характеристики">120</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<quantity location="Основной склад">3</quantity><quantity location="Владивосток">12</quantity>
+<quantity location="Основной склад">2</quantity><quantity location="Владивосток">12</quantity>
 </offer>
 <offer id='"00183420"' available="true">
 <name>Жилет спасательный COMFORT DOCKER (Докер)140 кг</name><price>3115</price><currencyId>RUR</currencyId>
@@ -17909,29 +17909,11 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <offer id='"00175861"' available="true">
 <name>Бак топливный HULK 22 л c указателем уровня, 46х30х26.5 см, Nuova Rade</name><price>6066</price><currencyId>RUR</currencyId>
 <categoryId>39</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fbak-toplivnyy-hulk-22-l-c-ukazatelem-urovnya-i-perehodnikom-nuova-rade_691067.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Nuova Rade</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/vnp9fjzbxhwvg9hmshtt7gcb5q5bdl8t/orig</picture>
 <model>&quot;00175861&quot;</model>
 <description>Бак топливный HULK 22 л c указателем уровня, 46х30х26.5 см, Nuova Rade. Размеры: 46х30.5х26.5. Ширина: 305. Длина: 460. Материал: полиэтилен. Высота: 265. Цвет: красный. Тип жидкости: бензин. Бренд: Nuova Rade. Производитель: Nuova Rade. Страна производителя: Италия. Страна производства: Италия. Топливный штуцер: 8. Заливная горловина: 63. Объём бака: 22. Вес: 1810 г</description>
 <param name="articul">&quot;00175861&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/bak-toplivnyy-hulk-22-l-c-ukazatelem-urovnya-46h30h26-5-sm-nuova-rade_573466_3657438656.jpg</param>
-<param name="Размеры" group="Характеристики">46х30.5х26.5</param>
-<param name="Ширина" group="Характеристики">305</param>
-<param name="Длина" group="Характеристики">460</param>
-<param name="Материал" group="Характеристики">полиэтилен</param>
-<param name="Высота" group="Характеристики">265</param>
-<param name="Цвет" group="Характеристики">красный</param>
-<param name="Тип жидкости" group="Характеристики">бензин</param>
-<param name="Бренд" group="Информация о производителе">Nuova Rade</param>
-<param name="Производитель" group="Информация о производителе">Nuova Rade</param>
-<param name="Страна производителя" group="Информация о производителе">Италия</param>
-<param name="Страна производства" group="Информация о производителе">Италия</param>
-<param name="Топливный штуцер" group="Характеристики">Ø 8</param>
-<param name="Заливная горловина" group="Характеристики">Ø 63</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="Объём бака" group="Характеристики">22</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-hulk-22-l-c-ukazatelem-urovnya-i-perehodnikom-nuova-rade-00175861.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00182114"' available="true">
 <name>Бак топливный SeaFlo, 24 л, без переходника</name><price>5874</price><currencyId>RUR</currencyId>
@@ -18075,7 +18057,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Объём бака" group="Характеристики">75</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-mobilnyy-s-zapravochnym-pistoletom-75-l-00199999.html</param>
 <param name="Длина топливного шланга" group="Характеристики">3</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00200000"' available="true">
 <name>Бак топливный мобильный с заправочным пистолетом, 119 л</name><price>17019</price><currencyId>RUR</currencyId>
@@ -18908,7 +18890,7 @@ Evinrude (4-15 лс): B4R4, B6R4, BR9.8R4, B15R4.</param>
 <param name="Диаметр коннектора в бак" group="Характеристики">13</param>
 <param name="Диаметр шланга внутренний" group="Характеристики">8</param>
 <param name="Диаметр шланга наружный" group="Характеристики">13</param>
-<quantity location="Основной склад">14</quantity><quantity location="Владивосток">47</quantity>
+<quantity location="Основной склад">13</quantity><quantity location="Владивосток">47</quantity>
 </offer>
 <offer id='"00193263"' available="true">
 <name>Шланг топливный армированный 50.8/62 мм, Semperit</name><price>3762</price><currencyId>RUR</currencyId>
@@ -21647,7 +21629,7 @@ Evinrude (4-15 лс): B4R4, B6R4, BR9.8R4, B15R4.</param>
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="Страна производства" group="Информация о производителе">Тайвань</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
-<quantity location="Основной склад">28</quantity><quantity location="Владивосток">16</quantity>
+<quantity location="Основной склад">27</quantity><quantity location="Владивосток">16</quantity>
 </offer>
 <offer id='"00100926"' available="true">
 <name>Панель с двумя разъёмами прикуривателя, белая</name><price>1514</price><currencyId>RUR</currencyId>
@@ -22012,7 +21994,7 @@ Evinrude (4-15 лс): B4R4, B6R4, BR9.8R4, B15R4.</param>
 <param name="Розетка USB" group="Установленные компоненты">2</param>
 <param name="Вольтметр" group="Установленные компоненты">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/razem-usb-5v-3-1a-i-cifrovoy-voltmetr-dlya-krepleniya-na-pribornuyu-panel-00178335.html</param>
-<quantity location="Основной склад">7</quantity><quantity location="Владивосток">6</quantity>
+<quantity location="Основной склад">8</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00178341"' available="true">
 <name>Разъем прикуривателя и цифровой вольтметр</name><price>942</price><currencyId>RUR</currencyId>
@@ -25510,7 +25492,7 @@ MREF130FEX-T. NGK: LKR6C. Вес: 50 г</description>
 <param name="2-тактные моторы" group="Характеристики">100-300</param>
 <param name="4-тактные моторы" group="Характеристики">F80-250</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/krylchatka-ohlazhdeniya-yamaha-100-300-f80-250-omax-00003910.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00005881"' available="true">
 <name>Крыльчатка охлаждения Yamaha 20D/25N (с 91- г.в.) Omax</name><price>564</price><currencyId>RUR</currencyId>
@@ -36287,7 +36269,7 @@ DF25A; 30A (с 2015 г.в.)</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="Длина провода" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/pompa-osushitelnaya-marine-rocket-750gph-2838-75-l-ch-12-v-00189130.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">89</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">88</quantity>
 </offer>
 <offer id='"00189132"' available="true">
 <name>Помпа осушительная Marine Rocket, 1100GPH (4163.5 л/ч), 12 В</name><price>1677</price><currencyId>RUR</currencyId>
@@ -42546,7 +42528,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Диаметр стойки" group="Характеристики">60</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">10</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/osnovanie-d229-mm-d60-mm-vreznoe-dlya-stoek-plug-in-00177114.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">125</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">124</quantity>
 </offer>
 <offer id='"00179954"' available="true">
 <name>Стойка для сидений 325-457 мм c переходником, алюминий, Marine Rocket</name><price>12491</price><currencyId>RUR</currencyId>
@@ -44728,8 +44710,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC</param>
 <offer id='"00072696"' available="true">
 <name>Трос рулевого управления 13 футов (3,96 м), нержавеющий, аналог М66</name><price>7735</price><currencyId>RUR</currencyId>
 <categoryId>185</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Ftros-rulevogo-upravleniya-13-futov-nerzhaveyuschiy-analog-m66_643607.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Pretech</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/z8x5d96jpg999qlwqrgg6fqmvdrxzsv7/orig</picture>
 <model>&quot;00072696&quot;</model>
 <description>Трос рулевого управления 13 футов (3,96 м), нержавеющий, аналог М66. Примечание: Может использоваться с редуктором фирмы:
 
@@ -44743,30 +44724,7 @@ Safe-T® QC, NFB™ 4.2, NFB™ Safe-T II
 - Ultraflex®:
 T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 3.96. Длина хода: 222 мм. Гарантия производителя: 2 года. Мин. радиус изгиба: 203. Бренд: Pretech. Производитель: Pretech. Страна: Корея. Материал сердечника: нержавеющая сталь. Длина тросa: 13. Тип/аналог: M66. Вес: 3250 г</description>
 <param name="articul">&quot;00072696&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/tros-rulevogo-upravleniya-13-futov-nerzhaveyuschiy-analog-m66_4356.jpg</param>
-<param name="Примечание" group="Примечание">Может использоваться с редуктором фирмы:
-
-- Pretech:
-3000 Gen II Rotary Single/Dual Helm (700010 / 700020)
-ZTS Gen II Rotary Single/Dual Helm (700040 / 700050)
- 
--Teleflex®:
-Safe-T® QC, NFB™ 4.2, NFB™ Safe-T II
-
-- Ultraflex®:
-T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC</param>
-<param name="Длина троса" group="Характеристики">3.96</param>
-<param name="Длина хода" group="Характеристики">222 мм</param>
-<param name="Гарантия производителя" group="Гарантия производителя">2 года.</param>
-<param name="Мин. радиус изгиба" group="Характеристики">203</param>
-<param name="Бренд" group="Информация о производителе">Pretech</param>
-<param name="Производитель" group="Информация о производителе">Pretech</param>
-<param name="Страна" group="Информация о производителе">Корея</param>
-<param name="Материал сердечника" group="Характеристики">нержавеющая сталь</param>
-<param name="Длина тросa" group="Характеристики">13</param>
-<param name="Тип/аналог" group="Характеристики">M66</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/tros-rulevogo-upravleniya-13-futov-3-96-m-nerzhaveyuschiy-analog-m66-00072696.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00072697"' available="true">
 <name>Трос рулевого управления 14 футов (4,27 м), нержавеющий, аналог М66</name><price>10730</price><currencyId>RUR</currencyId>
@@ -52425,7 +52383,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 5.49. Те
 <param name="Размеры АКБ макс. ДхШхВ" group="Размеры и вес">262х173</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kreplenie-dlya-akb-280h178-00120433.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">18</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">17</quantity>
 </offer>
 <offer id='"00127744"' available="true">
 <name>Крепление для АКБ 300х165 мм, с рамкой</name><price>1964</price><currencyId>RUR</currencyId>
@@ -67514,7 +67472,7 @@ MR20FH</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Светодиод" group="Характеристики">2835</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/svetilnik-kayutnyy-svetodiodnyy-12v-d168-mm-belyy-svet-00202054.html</param>
-<quantity location="Основной склад">3</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">3</quantity><quantity location="Владивосток">3</quantity>
 </offer>
 <offer id='"11452250"' available="true">
 <name>Прокладка ГБЦ Marine Rocket (F40-01.02.00.04)</name><price>3055</price><currencyId>RUR</currencyId>
@@ -68552,7 +68510,7 @@ MR20FH</param>
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/svetilnik-kayutnyy-setodiodnyy-teplyy-belyy-svet-10-30-v-seaflo-00197332.html</param>
-<quantity location="Основной склад">8</quantity><quantity location="Владивосток">0</quantity>
+<quantity location="Основной склад">7</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00197331"' available="true">
 <name>Светильник каютный светодиодный теплый белый свет 12 В, SeaFlo</name><price>979</price><currencyId>RUR</currencyId>
@@ -68638,7 +68596,7 @@ MR20FH</param>
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/svetilnik-kayutnyy-svetodiodnyy-belyy-svet-12-v-d168mm-seaflo-00197329.html</param>
-<quantity location="Основной склад">22</quantity><quantity location="Владивосток">3</quantity>
+<quantity location="Основной склад">22</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11562372"' available="true">
 <name>Ось с коромыслами в сборе MREF40 Marine Rocket (F40-01.04.10.00)</name><price>24911</price><currencyId>RUR</currencyId>
@@ -99634,7 +99592,7 @@ F80 (4-тактный). 1999-2002
 09482-00661
 094820066
 09482-0066</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">178</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">176</quantity>
 </offer>
 <offer id='"00156894"' available="true">
 <name>Крыльчатка охлаждения Yamaha F80A/B,F90A/B,F100A/C/D, Omax</name><price>769</price><currencyId>RUR</currencyId>
@@ -179104,7 +179062,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC</param>
 • В системе используется специальное высококачественное гидравлическое масло, гарантирующее оптимальную работу насоса.</param>
 <param name="С регулировкой наклона руля" group="Характеристики">Нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gidravlicheskaya-sistema-rulevogo-upravleniya-do-90-l-s-marine-rocket-00194614.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00194396"' available="true">
 <name>Гидравлическая система рулевого управления для 3-моторов 300 л.с (TBE-8096, 800-966 мм), Sea First</name><price>270578</price><currencyId>RUR</currencyId>
@@ -197862,7 +197820,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Диаметр ниппеля" group="Характеристики">13</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/shtucer-toplivnyy-v-bak-suzuki-adapter-metall-od-13mm-sovmestim-s-c14535-29515.html</param>
-<quantity location="Основной склад">57</quantity><quantity location="Владивосток">84</quantity>
+<quantity location="Основной склад">57</quantity><quantity location="Владивосток">83</quantity>
 </offer>
 <offer id='"27878"' available="true">
 <name>Переходник топливный Yamaha (коннектор;пластик;ID:8.5mm;3/8), совместим с C14510</name><price>378</price><currencyId>RUR</currencyId>
