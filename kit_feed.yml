@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29 09:38">
+<yml_catalog date="2026-12-30 09:21">
 <shop>
 <name>ТД МК — обновление KIT</name><company>ТД МК</company><url>https://td-mk.ru/</url>
 <currencies><currency id="RUR" rate="1"/></currencies>
@@ -1329,7 +1329,7 @@ MREF60FVEL-T. Бренд: Marine Rocket. Страна производителя
 <param name="Производитель" group="Информация о производителе">Easterner</param>
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gorlovina-toplivnaya-s-gryazeotvodom-hromir-stal-11408895.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">61</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">60</quantity>
 </offer>
 <offer id='"00183949"' available="true">
 <name>Горловина заливная 38 мм с грязеотводом, нержавеющая сталь, Marine Rocket</name><price>2297</price><currencyId>RUR</currencyId>
@@ -2631,7 +2631,7 @@ MREF60FVEL-T. Бренд: Marine Rocket. Страна производителя
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/derzhatel-spinninga-povorotnyy-s-krepleniem-k-leeru-marine-rocket-00196893.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">31</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00198947"' available="true">
 <name>Держатель спиннинга 2 стакана черный, SeaFlo</name><price>1397</price><currencyId>RUR</currencyId>
@@ -7018,7 +7018,7 @@ Marine Rocket: MRF9.9LHS</param>
 Пример:
 Гребной винт с шагом 500 мм (20 дюймов) при каждом полном обороте должен был бы передвигать судно на 0,5 м при условии отсутствия скольжения (то есть если бы винт ввинчивался в воду, как в твердую среду). Но поскольку винт отбрасывает воду назад, истинное перемещение судна будет меньше.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/grebnoy-vint-3x8-1-2x7-1-2-marine-rocket-11286687.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"11286688"' available="true">
 <name>Гребной винт 3x8-1/2x8-1/2, Marine Rocket</name><price>3116</price><currencyId>RUR</currencyId>
@@ -15246,23 +15246,11 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <offer id='"00178271"' available="true">
 <name>Рулевое колесо Osculati, диаметр 350 мм, цвет черный</name><price>8697</price><currencyId>RUR</currencyId>
 <categoryId>35</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Frulevoe-koleso-osculati-diametr-350-mm-cvet-chernyy_691822.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Osculati</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/8wkn2x6g9tcvctp7lktkf7flhfplzvzt/orig</picture>
 <model>&quot;00178271&quot;</model>
 <description>Рулевое колесо Osculati, диаметр 350 мм, цвет черный. Цвет: черный. Диаметр: 350. Бренд: Osculati. Производитель: Osculati. Страна: Италия. Обод, материал: полиуретан. Спицы, материал: нержавеющая сталь. Диаметр посадки на вал: 3/4. Вес: 1500 г</description>
 <param name="articul">&quot;00178271&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/rulevoe-koleso-osculati-diametr-350-mm-cvet-chernyy_691823.jpg</param>
-<param name="Цвет" group="Характеристики">черный</param>
-<param name="Диаметр" group="Размеры">350</param>
-<param name="Бренд" group="Информация о производителе">Osculati</param>
-<param name="Производитель" group="Информация о производителе">Osculati</param>
-<param name="Страна" group="Информация о производителе">Италия</param>
-<param name="Обод, материал" group="Характеристики">полиуретан</param>
-<param name="Спицы, материал" group="Характеристики">нержавеющая сталь</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="Диаметр посадки на вал" group="Размеры">3/4</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/rulevoe-koleso-osculati-iz-myagkogo-poliuretana-so-spicami-iz-nerzhaveyuschey-stali-diametr-350-mm-cvet-chernyy-00178271.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00178276"' available="true">
 <name>Рулевое колесо Osculati, диаметр 350 мм, цвет серый</name><price>10311</price><currencyId>RUR</currencyId>
@@ -15463,7 +15451,7 @@ DP280-290, DP-A / E. Серия может быть установлена ка�
 <param name="Страна" group="Информация о производителе">Италия</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/zaglushka-dekorativnaya-dlya-rulevyh-koles-leader-tanegum-chernaya-00179221.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00179222"' available="true">
 <name>Заглушка декоративная для рулевых колес Leader Tanegum, серая</name><price>1632</price><currencyId>RUR</currencyId>
@@ -26360,7 +26348,7 @@ Kohler: 359771</param>
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/predohranitel-avtomaticheskiy-50-a-00197895.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">11</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
 </offer>
 <offer id='"00197896"' available="true">
 <name>Предохранитель автоматический 70 А</name><price>1222</price><currencyId>RUR</currencyId>
@@ -34072,7 +34060,7 @@ DF25A; 30A (с 2015 г.в.)</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">100</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/voltmetr-analogovyy-8-16-v-chernyy-ciferblat-nerzhaveyuschiy-obodok-d-53-mm-00072856.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">33</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">13</quantity>
 </offer>
 <offer id='"00072857"' available="true">
 <name>Вольтметр аналоговый 8-16 В, белый циферблат, нержавеющий ободок, д. 52 мм, Marine Rocket</name><price>1897</price><currencyId>RUR</currencyId>
@@ -35023,7 +35011,7 @@ DF25A; 30A (с 2015 г.в.)</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">10-32</param>
 <param name="Глубина измерения" group="Размеры и вес">450</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/datchik-urovnya-450-mm-0-190-om-evro-nerzhaveyuschiy-00183838.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">8</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
 </offer>
 <offer id='"00183839"' available="true">
 <name>Датчик уровня 550 мм, 0-190 Ом, S5, Marine Rocket</name><price>3780</price><currencyId>RUR</currencyId>
@@ -37907,7 +37895,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Рабочее напряжение, DC" group="Характеристики">12 (24*)</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">100</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ukazatel-urovnya-topliva-240-33-om-us-belyy-ciferblat-nerzhaveyuschiy-obodok-d-53-mm-00110476.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">66</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">65</quantity>
 </offer>
 <offer id='"00122395"' available="true">
 <name>Указатель уровня топлива 240-33 Ом (US), черный циферблат, черный ободок, д. 52 мм, Marine Rocket</name><price>2005</price><currencyId>RUR</currencyId>
@@ -39917,7 +39905,7 @@ A - сигнализация (на лампочку, аварийная сигн
 <param name="Производитель" group="Информация о производителе">Патриот</param>
 <param name="Страна производителя" group="Информация о производителе">Россия</param>
 <param name="Длина, см" group="Характеристики">180</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">26</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">25</quantity>
 </offer>
 <offer id='"00175011"' available="true">
 <name>Весло 152 см серое (комплект из двух весел)</name><price>4306</price><currencyId>RUR</currencyId>
@@ -47228,8 +47216,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 5.49. Те
 <offer id='"00142054"' available="true">
 <name>Основание стойки леера 7/8 (22 мм), 45 град, круглое под сварку</name><price>916</price><currencyId>RUR</currencyId>
 <categoryId>122</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fosnovanie-stoyki-leera-7-8-22-mm-45-grad-krugloe-pod-svarku_647955.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Sumar</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/lldnwd8ft4n7xklr4qkk9lt9ds6gljdn/orig</picture>
 <model>&quot;00142054&quot;</model>
 <description>Основание стойки леера 7/8&quot; (22 мм), 45 град, круглое под сварку. Материал: нержавеющая сталь. Для трубы: 22. Марка стали: AISI 316. Угол: 45. Бренд: Sumar. Производитель: Sumar. Страна производителя: Китай. Информация: Химический состав и свойства нержавеющей стали
 
@@ -47250,33 +47237,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC. Длина троса: 5.49. Те
 В сегодняшнее время одними из самых потребляемых зарубежных марок стали в СНГ являются AISI 304 
 (аналог 08Х18Н10) и AISI 430 (улучшенный аналог стали 08Х17) Сталь AISI 304 является немагнитной аустенитный класс), AISI 430 – магнитной (ферритный класс). Вес: 130 г</description>
 <param name="articul">&quot;00142054&quot;</param>
-<param name="Материал" group="Характеристики">нержавеющая сталь</param>
-<param name="Для трубы" group="Характеристики">22</param>
-<param name="Марка стали" group="Характеристики">AISI 316</param>
-<param name="Угол" group="Характеристики">45</param>
-<param name="Бренд" group="Информация о производителе">Sumar</param>
-<param name="Производитель" group="Информация о производителе">Sumar</param>
-<param name="Страна производителя" group="Информация о производителе">Китай</param>
-<param name="Информация" group="Информация">Химический состав и свойства нержавеющей стали
-
-Степень коррозионной стойкости сплава можно определить содержанию основных элементов сплава - хрома и никеля. 
-Если содержание хрома в сплаве больше 12% - это уже нержавеющий металл в обычных условиях и в слабоагрессивных средах. 
-При содержании хрома более 17% в сплаве, это коррозионностойкий сплав в агрессивных средах (например, в 50% концентрированной азотной кислоте).
-В зоне контакта хромсодержащего сплава с агрессивной средой образуется защитная оксидная плёнка, которая защищает сплав от воздействия окружающей среды.
-Коррозионная стойкость нержавеющей стали проявляется именно из-за наличия защитной плёнки. 
-Кроме того, большое значение имеют такие характеристики: однородность металла, состояние поверхности, отсутствие склонности межкристаллической коррозии.
-
-Виды нержавеющей стали 
-
-Н/ж сталь бывает магнитной (ферритный класс) или немагнитной (аустенитный класс). 
-Магнитные свойства не влияют на эксплуатационные характеристики нержавеющей стали, в частности на коррозионную стойкость. 
-Различие магнитных свойств - это следствие различия внутренней структуры сталей, которая напрямую зависит от химического состава нержавейки.
-Изделия из аустенитных нержавеющих сталей при нормальных условиях - немагнитные, но после холодного деформирования (любой мехобработки) могут проявлять некоторые магнитные свойства (часть аустенита превращается в феррит). Каждый материал характеризуется способностью намагничиваться, это применимо и к нержавеющим сталям.
-
-В сегодняшнее время одними из самых потребляемых зарубежных марок стали в СНГ являются AISI 304 
-(аналог 08Х18Н10) и AISI 430 (улучшенный аналог стали 08Х17) Сталь AISI 304 является немагнитной аустенитный класс), AISI 430 – магнитной (ферритный класс).</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00142056"' available="true">
 <name>Основание стойки леера 1 (25.4 мм), 45 град, круглое под сварку</name><price>863</price><currencyId>RUR</currencyId>
@@ -51090,7 +51051,7 @@ WEM1233A_MR
 <param name="Дальность света, мили" group="Характеристики">2</param>
 <param name="Крепление к корпусу" group="Характеристики">съёмная стойка</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ogon-topovyy-na-stoyke-750-1110-mm-svetodiodnyy-12-v-00200146.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00200147"' available="true">
 <name>Огонь топовый на стойке 8, светодиодный, 12 В</name><price>2249</price><currencyId>RUR</currencyId>
@@ -59035,7 +58996,7 @@ MR20FH</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/nasos-samovsasyvayuschiy-dlya-chernyh-vod-12-v-seaflo-00197311.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">9</quantity>
 </offer>
 <offer id='"00183103"' available="true">
 <name>Анод алюминиевый для валолинии, D63x100 мм; L100 мм</name><price>3024</price><currencyId>RUR</currencyId>
@@ -67438,7 +67399,7 @@ MR20FH</param>
 <param name="Страна производителя" group="Информация о производителе">США</param>
 <param name="Рабочие напряжение" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ukazatel-vysoty-podema-plm-belyy-00165998.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
 </offer>
 <offer id='"00160163"' available="true">
 <name>Реле гидроподъемника CMC</name><price>1679</price><currencyId>RUR</currencyId>
@@ -74224,32 +74185,12 @@ Sierra: 18-5107-1</param>
 <offer id='"00174561"' available="true">
 <name>Кресло мягкое складное Classic, обивка винил, цвет серый/красный, Marine Rocket</name><price>5645</price><currencyId>RUR</currencyId>
 <categoryId>317</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fkreslo-myagkoe-skladnoe-classic-obivka-vinil-cvet-seryy-krasnyy-marine-rocket_690115.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Marine Rocket</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/cmwjmrhvk2tclc45th88bqx69qbnnfjc/orig</picture>
 <model>&quot;00174561&quot;</model>
 <description>Кресло мягкое складное Classic, обивка винил, цвет серый/красный, Marine Rocket. Примечание: Цветовая гамма изделия может отличаться в зависимости от партии товара, также могут быть незначительные отличия оттенка цвета разных деталей одного изделия. Указанные расхождения в цвете не являются браком и объясняются технологическими особенностями производства. Характеристики, комплектация и цветовая гамма товара могут быть изменены производителем в зависимости от серии поставки без предварительного уведомления.
 Перед оформлением заказа, пожалуйста, уточняйте цвет и наличие товара на складе. Тип: Складные. Цвет: серый/красный. Глубина: 395. Габариты: 395х420х510. Бренд: Marine Rocket. Страна производителя: Китай. Страна производства: Китай. Высота общая: 510. Ширина общая: 420. Крепежные размеры: 5&quot; х 5&quot;. Материал обивки: винил. Петли: алюминий. Рама/каркас: пластик. Вес: 4300 г</description>
 <param name="articul">&quot;00174561&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/kreslo-myagkoe-skladnoe-classic-obivka-vinil-cvet-seryy-krasnyy-marine-rocket_690114.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/kreslo-myagkoe-skladnoe-classic-obivka-vinil-cvet-seryy-krasnyy-marine-rocket_690116.jpg</param>
-<param name="Примечание" group="Примечание">Цветовая гамма изделия может отличаться в зависимости от партии товара, также могут быть незначительные отличия оттенка цвета разных деталей одного изделия. Указанные расхождения в цвете не являются браком и объясняются технологическими особенностями производства. Характеристики, комплектация и цветовая гамма товара могут быть изменены производителем в зависимости от серии поставки без предварительного уведомления.
-Перед оформлением заказа, пожалуйста, уточняйте цвет и наличие товара на складе.</param>
-<param name="Тип" group="Характеристики">Складные</param>
-<param name="Цвет" group="Характеристики">серый/красный</param>
-<param name="Глубина" group="Характеристики">395</param>
-<param name="Габариты" group="Характеристики">395х420х510</param>
-<param name="Бренд" group="Информация о производителе">Marine Rocket</param>
-<param name="Страна производителя" group="Информация о производителе">Китай</param>
-<param name="Страна производства" group="Информация о производителе">Китай</param>
-<param name="Высота общая" group="Характеристики">510</param>
-<param name="Ширина общая" group="Характеристики">420</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="Крепежные размеры" group="Характеристики">5&quot; х 5&quot;</param>
-<param name="Материал обивки" group="Материал изделия">винил</param>
-<param name="Петли" group="Материал изделия">алюминий</param>
-<param name="Рама/каркас" group="Материал изделия">пластик</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kreslo-myagkoe-skladnoe-classic-sero-krasnoe-00174561.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">11</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11375791"' available="true">
 <name>Кабель Suzuki, 1 м</name><price>19367</price><currencyId>RUR</currencyId>
@@ -91649,7 +91590,7 @@ MREF60</param>
 <param name="Ток номинальный" group="Характеристики">15</param>
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/razem-prikurivatelya-vreznoy-chrnyy-upakovka-iz-50-sht-11513826.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">19</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">18</quantity>
 </offer>
 <offer id='"11543419"' available="true">
 <name>Разъем USB 5В 4.2А и вольтметр цифровой 5-30 В (упаковка из 10 шт.)</name><price>8783</price><currencyId>RUR</currencyId>
@@ -96781,27 +96722,11 @@ WEM1233AA-50 12/24
 <offer id='"00072660"' available="true">
 <name>Рулевое колесо LEADER PLAST черный обод серебряные спицы д. 360 мм</name><price>11028</price><currencyId>RUR</currencyId>
 <categoryId>35</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Frulevoe-koleso-leader-plast-chernyy-obod-serebryanye-spicy-d-360-mm_87775_2302184062.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Volanti Luisi</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/18796383/q6tbhndlfddq7drmn7mhp58zlv8ccks4/orig</picture>
 <model>&quot;00072660&quot;</model>
 <description>Рулевое колесо LEADER PLAST черный обод серебряные спицы д. 360 мм. Вес: 1230. Цвет: черный. Диаметр: 360. Габариты: 360х360х100. Гарантия производителя: 2 года. Бренд: Volanti Luisi. Производитель: Volanti Luisi. Страна: Италия. Обод, материал: пластик. Спицы, материал: нержавеющая сталь. Высота ступицы до обода: 95. Диаметр посадки на вал: 3/4. Вес: 1260 г</description>
 <param name="articul">&quot;00072660&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/rulevoe-koleso-leader-plast-chernyy-obod-serebryanye-spicy-d-360-mm_87775_3180994668.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/rulevoe-koleso-leader-plast-chernyy-obod-serebryanye-spicy-d-360-mm_87775_3707517897.jpg</param>
-<param name="Вес" group="Характеристики">1230</param>
-<param name="Цвет" group="Характеристики">черный</param>
-<param name="Диаметр" group="Размеры">360</param>
-<param name="Габариты" group="Размеры">360х360х100</param>
-<param name="Гарантия производителя" group="Гарантия производителя">2 года.</param>
-<param name="Бренд" group="Информация о производителе">Volanti Luisi</param>
-<param name="Производитель" group="Информация о производителе">Volanti Luisi</param>
-<param name="Страна" group="Информация о производителе">Италия</param>
-<param name="Обод, материал" group="Характеристики">пластик</param>
-<param name="Спицы, материал" group="Характеристики">нержавеющая сталь</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">6</param>
-<param name="Диаметр посадки на вал" group="Размеры">3/4</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/rulevoe-koleso-leader-plast-chernyy-obod-serebryanye-spicy-d-360-mm-00072660.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00188563"' available="true">
 <name>Рычаг стеклоочистителя пантографный, регулируемый 330-460 мм, Marine Rocket</name><price>6568</price><currencyId>RUR</currencyId>
@@ -99608,7 +99533,7 @@ Marine Rocket Prime обеспечивает уверенное качество
 <param name="Мощность номинальная, 4 Ом" group="Акустика (динамики)">2х60</param>
 <param name="Цвет акустики" group="Акустика (динамики)">белый + серый</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/morskaya-akustika-6-5-s-rgb-marine-rocket-00192405.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">118</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">116</quantity>
 </offer>
 <offer id='"00201841"' available="true">
 <name>Морская акустика 6.5 (1 шт.)</name><price>1772</price><currencyId>RUR</currencyId>
@@ -113941,18 +113866,12 @@ Tohatsu: 346-65013-0, 346650130M. Диаметр внешний: 30. Вес: 300
 <offer id='"11595266"' available="true">
 <name>Сальник Mercury, Recmar</name><price>1005</price><currencyId>RUR</currencyId>
 <categoryId>119</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fsalnik-mercury-recmar_832049_1250299241.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20459843/zc9ntzvpdlnlzz6q52mxc7g4jwvf9bmn/orig</picture>
 <vendor>Recmar</vendor>
 <model>&quot;11595266&quot;</model>
-<description>Сальник Mercury, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Страна производства: Испания. Каталожный номер: Mercruiser: 26-814670, 814670. Вес: 40 г</description>
+<description>Сальник Mercury, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Страна производства: Испания. Каталожный номер: Mercruiser: 26-814670, 814670. Вес: 3000 г</description>
 <param name="articul">&quot;11595266&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/salnik-mercury-recmar_832049_3709897837.jpg</param>
-<param name="Бренд" group="Информация о производителе">Recmar</param>
-<param name="Производитель" group="Информация о производителе">Recmar</param>
-<param name="Страна производителя" group="Информация о производителе">Испания</param>
-<param name="Страна производства" group="Информация о производителе">Испания</param>
-<param name="Каталожный номер" group="Номера в каталоге">Mercruiser: 26-814670, 814670</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11595265"' available="true">
 <name>Сальник торсионного вала Mercury 35-75, Recmar</name><price>749</price><currencyId>RUR</currencyId>
@@ -143125,17 +143044,12 @@ Yamaha: 663-44322-00, 663-44322-00-00, 6634432200, 663443220000, 670-44322-00, 6
 <offer id='"11595279"' available="true">
 <name>Прокладка пластины помпы Mercury 30-60, Recmar</name><price>207</price><currencyId>RUR</currencyId>
 <categoryId>236</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fprokladka-plastiny-pompy-mercury-30-60-recmar_832062_148701818.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20459843/vnmp7f6zjssrwjcsgx8mhjrjm9mdv94h/orig</picture>
 <vendor>Recmar</vendor>
 <model>&quot;11595279&quot;</model>
-<description>Прокладка пластины помпы Mercury 30-60, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Каталожный номер: Mercruiser/Mercury: 27-19701, 27-8M0224241, 27-8M4502052, 8M0036675, 8M4502052. Вес: 40 г</description>
+<description>Прокладка пластины помпы Mercury 30-60, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Каталожный номер: Mercruiser/Mercury: 27-19701, 27-8M0224241, 27-8M4502052, 8M0036675, 8M4502052. Вес: 3000 г</description>
 <param name="articul">&quot;11595279&quot;</param>
-<param name="Бренд" group="Информация о производителе">Recmar</param>
-<param name="Производитель" group="Информация о производителе">Recmar</param>
-<param name="Страна производителя" group="Информация о производителе">Испания</param>
-<param name="Каталожный номер" group="Номера в каталоге">Mercruiser/Mercury: 27-19701, 27-8M0224241, 27-8M4502052, 8M0036675, 8M4502052</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/prokladka-plastiny-pompy-mercury-30-60-recmar-11595279.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11595252"' available="true">
 <name>Патрубок корпуса помпы Mercury 6-15, Recmar</name><price>290</price><currencyId>RUR</currencyId>
@@ -151301,7 +151215,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">3</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/komplekt-dlya-ustanovki-vodootlivnoy-pompy-s-diametrom-vyhodnogo-patrubka-29-mm-00120376.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">86</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">81</quantity>
 </offer>
 <offer id='"00013340"' available="true">
 <name>Шланг для водооткачивающих помп, диаметр внутренний 19 мм, бухта 15 м</name><price>2132</price><currencyId>RUR</currencyId>
@@ -154611,7 +154525,7 @@ Yamaha: 682-11610-00, 682-11610-01, 682-11610-01-00, 682-11610-0100, 6821161000,
 <param name="Страна производителя" group="Информация о производителе">США</param>
 <param name="Рабочие напряжение" group="Характеристики">12</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/ukazatel-vysoty-podema-plm-chernyy-00165997.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">9</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">8</quantity>
 </offer>
 <offer id='"00160162"' available="true">
 <name>Насос гидравлический в сборе для подъемников CMC PT35 и 65302_PL65, скоростной</name><price>68265</price><currencyId>RUR</currencyId>
@@ -155762,7 +155676,7 @@ Mercury все модели от 50 до 300 V6  л.с.</param>
 <offer id='"00103639"' available="true">
 <name>Подъёмник мотора гидравлический 50-300 л.с. вертикальный, скоростной (Power-Lift), CMC</name><price>178269</price><currencyId>RUR</currencyId>
 <categoryId>287</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fpodmnik-motora-gidravlicheskiy-50-300-l-s-vertikalnyy-skorostnoy-power-lift_649460.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/lqjczm4v2tkbbbthnx9dmlb8gc67fnn4/orig</picture>
 <vendor>CMC</vendor>
 <model>&quot;00103639&quot;</model>
 <description>Подъёмник мотора гидравлический 50-300 л.с. вертикальный, скоростной (Power-Lift), CMC. Примечание: Не подходит для моторов Mercury 4.6L V8 AMS-секция VERADO 250-300 л.с. Применимость: Подходит для моторов:
@@ -155778,47 +155692,7 @@ Mercury все модели от 50 до 300 V6 л.с. Материал: алю�
 - Крепежные болты.
 - Инструкция (Англ. язык). Максимальный вес мотора: 315. Длина хода: 127. Вес: 22. Вынос: 140. Серия: PL-65 HS. Тяговое усилие: 3500 кг. Гарантия производителя: 1 год. Тип устройства: Power-Lift. Для моторов: 50-300. Кол-во в упаковке: 1. Бренд: CMC. Производитель: CMC. Страна производителя: США. Рабочие напряжение: 12. Гидронасос: встроен. Указатель уровня в комплекте: нет. Толщина профиля: 12.7/19. Скорость подъёма: 8. 1. Вес: 23130 г</description>
 <param name="articul">&quot;00103639&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/podmnik-motora-gidravlicheskiy-50-300-l-s-vertikalnyy-skorostnoy-power-lift_649461.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/podmnik-motora-gidravlicheskiy-do-300-l-s-vertikalnyy-skorostnoy-power-lift_616476.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/podmnik-motora-gidravlicheskiy-do-300-l-s-vertikalnyy-skorostnoy-power-lift_638355.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/podmnik-motora-gidravlicheskiy-do-300-l-s-vertikalnyy-skorostnoy-power-lift_648610.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/podmnik-motora-gidravlicheskiy-50-300-l-s-vertikalnyy-skorostnoy-power-lift_649459.jpg</param>
-<param name="Примечание" group="Примечание">Не подходит для моторов Mercury 4.6L V8 AMS-секция VERADO 250-300 л.с.</param>
-<param name="Применимость" group="Применимость">Подходит для моторов:
-Suzuki все модели от DF40A до DF300A
-Yamaha все модели от 50 до 300 л.с.
-Honda все модели от 50 до 250 л.с.
-Tohatsu  все модели от 50 до 250 л.с.
-Mercury все модели от 50 до 300 V6  л.с.</param>
-<param name="Материал" group="Характеристики">алюминий (6061-T6)</param>
-<param name="Перечень комплекта" group="Перечень комплекта">- Подъёмник мотора 65302_PL65.
-- Силовые провода.
-- Реле - 80 А - 2 шт.
-- Предохранитель - 40 A.
-- Тумблер трехпозиционный.
-- Крепежные болты.
-- Инструкция (Англ. язык).</param>
-<param name="Максимальный вес мотора" group="Характеристики">315</param>
-<param name="Длина хода" group="Характеристики">127</param>
-<param name="Вес" group="Характеристики">22</param>
-<param name="Вынос" group="Характеристики">140</param>
-<param name="Серия" group="Характеристики">PL-65 HS</param>
-<param name="Тяговое усилие" group="Характеристики">3500 кг</param>
-<param name="Гарантия производителя" group="Гарантия производителя">1 год.</param>
-<param name="Тип устройства" group="Характеристики">Power-Lift</param>
-<param name="Для моторов" group="Характеристики">50-300</param>
-<param name="Кол-во в упаковке" group="Характеристики">1</param>
-<param name="Бренд" group="Информация о производителе">CMC</param>
-<param name="Производитель" group="Информация о производителе">CMC</param>
-<param name="Страна производителя" group="Информация о производителе">США</param>
-<param name="Рабочие напряжение" group="Характеристики">12</param>
-<param name="Гидронасос" group="Характеристики">встроен</param>
-<param name="Указатель уровня в комплекте" group="Характеристики">нет</param>
-<param name="Толщина профиля" group="Характеристики">12.7/19</param>
-<param name="Скорость подъёма" group="Характеристики">8</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podmnik-motora-gidravlicheskiy-50-300-l-s-vertikalnyy-skorostnoy-power-lift-00103639.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00103638"' available="true">
 <name>Подъёмник мотора гидравлический 50-300 л.с. вертикальный (Power-Lift), CMC</name><price>177822</price><currencyId>RUR</currencyId>
@@ -155912,18 +155786,12 @@ Mercury все модели от 50 до 300 V6  л.с.</param>
 <offer id='"00187305"' available="true">
 <name>Подрулевой переключатель, двойной, Bob&amp;apos;s</name><price>12306</price><currencyId>RUR</currencyId>
 <categoryId>288</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fpodrulevoy-pereklyuchatel-dvoynoy-bob-s_705422_1855036421.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
-<vendor>Bob's Machine</vendor>
+<picture>https://avatars.mds.yandex.net/get-yastore/20459843/5fr7zbd5n5hv4wzqllcxpp8j4k2gtw4k/orig</picture>
+<vendor>Bob&amp;apos;s Machine</vendor>
 <model>&quot;00187305&quot;</model>
 <description>Подрулевой переключатель, двойной, Bob's. Бренд: Bob's Machine. Производитель: Bob's Machine. Страна производителя: США. Рабочее напряжение, DC: 12. Вес: 510 г</description>
 <param name="articul">&quot;00187305&quot;</param>
-<param name="Бренд" group="Информация о производителе">Bob's Machine</param>
-<param name="Производитель" group="Информация о производителе">Bob's Machine</param>
-<param name="Страна производителя" group="Информация о производителе">США</param>
-<param name="Страна производства" group="Информация о производителе">США</param>
-<param name="Рабочее напряжение, DC" group="Характеристики">12</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podrulevoy-pereklyuchatel-dvoynoy-bob-s-00187305.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00181423"' available="true">
 <name>Громкоговоритель с туманным горном и сиреной, 12 В</name><price>49101</price><currencyId>RUR</currencyId>
@@ -156729,7 +156597,7 @@ Mercury все модели от 50 до 300 V6  л.с.</param>
 <param name="Важно!" group="Примечание">Производитель оставляет за собой право на внесение изменений в конструктивные особенности товара, его комплектацию и дизайн.
 Пожалуйста, перед совершением покупки сверяйте характеристики интересующего вас товара, в том числе и информацию о наличии данной позиции.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/podrulivayuschee-ustroystvo-quick-d125mm-40kgf-12v-00186098.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00186097"' available="true">
 <name>Подруливающее устройство Quick, D125mm, 30KGF, 12 В</name><price>131812</price><currencyId>RUR</currencyId>
@@ -158396,23 +158264,12 @@ BF 60А 2010 г. - наст. время</param>
 <offer id='"00110763"' available="true">
 <name>Стойка столешницы с креплениями, высота 750 мм</name><price>10547</price><currencyId>RUR</currencyId>
 <categoryId>175</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fstoyka-stoleshnicy-s-krepleniyami-vysota-750-mm_627773.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/n7q9qd5f9jzkgxl75nvjgpt8csmjnjgn/orig</picture>
 <vendor>Springfield</vendor>
 <model>&quot;00110763&quot;</model>
 <description>Стойка столешницы с креплениями, высота 750 мм. Высота: 750. Материал: алюминий. Бренд: Springfield. Производитель: Springfield. Страна производителя: США. Страна производства: Китай. Диаметр крепежного отверстия: 7. Диаметр стойки: 60. 1. Вес: 2680 г</description>
 <param name="articul">&quot;00110763&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/stoyka-stoleshnicy-s-krepleniyami-vysota-750-mm_618545.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/stoyka-stoleshnicy-s-krepleniyami-vysota-750-mm_618546.jpg</param>
-<param name="Высота" group="Характеристики">750</param>
-<param name="Материал" group="Материал изделия">алюминий</param>
-<param name="Бренд" group="Информация о производителе">Springfield</param>
-<param name="Производитель" group="Информация о производителе">Springfield</param>
-<param name="Страна производителя" group="Информация о производителе">США</param>
-<param name="Страна производства" group="Информация о производителе">Китай</param>
-<param name="Диаметр крепежного отверстия" group="Характеристики">7</param>
-<param name="Диаметр стойки" group="Характеристики">60</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00017508"' available="true">
 <name>Стойка столешницы 675 мм вкручивается в основание, анодированный алюминий</name><price>7883</price><currencyId>RUR</currencyId>
@@ -160630,7 +160487,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Рабочее напряжение, AC" group="Характеристики">125</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">25</param>
 <param name="Ток номинальный (12В)" group="Характеристики">16</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">21</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00117559"' available="true">
 <name>Переключатель двухпозиционный ON-OFF 12 В/16А 2Р</name><price>350</price><currencyId>RUR</currencyId>
@@ -161518,7 +161375,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Ток номинальный (12В)" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/pereklyuchatel-trehpozicionnyy-on-on-on-12-v-20a-8r-00201188.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">48</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">47</quantity>
 </offer>
 <offer id='"00164458"' available="true">
 <name>Переключатель трехпозиционный ON-ON-ON 12 В/20А 8Р с подсветкой 2-х положений</name><price>504</price><currencyId>RUR</currencyId>
@@ -163255,7 +163112,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Замок с ключом" group="Характеристики">нет</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">72</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/lyuchok-palubnyy-4-chernyy-00173958.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">95</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">83</quantity>
 </offer>
 <offer id='"00003578"' available="true">
 <name>Люк смотровой 373 х 373 мм, черный</name><price>6977</price><currencyId>RUR</currencyId>
@@ -163445,7 +163302,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Замок с ключом" group="Характеристики">нет</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">96</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/lyuchok-palubnyy-6-chernyy-00136066.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">185</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">175</quantity>
 </offer>
 <offer id='"00120437"' available="true">
 <name>Лючок палубный 6</name><price>545</price><currencyId>RUR</currencyId>
@@ -163512,7 +163369,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="Для цепи" group="Характеристики">6-8</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/stopor-yakornoy-cepi-6-8-mm-marine-rocket-00194178.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">4</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
 </offer>
 <offer id='"00195942"' available="true">
 <name>Скоба такелажная, 8 мм Marine Rocket</name><price>144</price><currencyId>RUR</currencyId>
@@ -163859,7 +163716,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/vertlyug-rym-skoba-8-mm-marine-rocket-00195856.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">5</quantity>
 </offer>
 <offer id='"00195855"' available="true">
 <name>Вертлюг рым/скоба 6 мм Marine Rocket</name><price>1000</price><currencyId>RUR</currencyId>
@@ -166221,7 +166078,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1000</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/nakonechnik-dlya-ramy-tenta-7-8-22-2mm-plastikovyy-belyy-00120388.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">360</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">380</quantity>
 </offer>
 <offer id='"00120387"' available="true">
 <name>Наконечник для рамы тента 7/8 (22,2 мм), пластиковый черный</name><price>81</price><currencyId>RUR</currencyId>
@@ -166240,7 +166097,7 @@ OFF - &quot;выключен&quot;. Тип: без фиксации. Вес: 14,
 <param name="Страна производителя" group="Информация о производителе">Тайвань</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1000</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/nakonechnik-dlya-ramy-tenta-7-8-22-2mm-plastikovyy-chernyy-00120387.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1472</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1492</quantity>
 </offer>
 <offer id='"00120385"' available="true">
 <name>Кронштейн скользящий для рамы тента 7/8 (22,2 мм), пластиковый белый</name><price>164</price><currencyId>RUR</currencyId>
@@ -168244,7 +168101,7 @@ T71FC, T72FC, T73NR FC, T81FC, T82FC, T83NRFC</param>
 • В системе используется специальное высококачественное гидравлическое масло, гарантирующее оптимальную работу насоса.</param>
 <param name="С регулировкой наклона руля" group="Характеристики">Нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gidravlicheskaya-sistema-rulevogo-upravleniya-do-150-l-s-marine-rocket-00194616.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00194614"' available="true">
 <name>Гидравлическая система рулевого управления до 90 л.с, Marine Rocket</name><price>55589</price><currencyId>RUR</currencyId>
@@ -168773,7 +168630,7 @@ Evinrude: от 65 до 300 л.с.</param>
 Дополнительные порты для подключения второго поста или гидроусилителя на насосе.</param>
 <param name="С регулировкой наклона руля" group="Характеристики">Нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gidravlicheskaya-sistema-rulevogo-upravleniya-do-150-l-s-sea-first-00182029.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00182028"' available="true">
 <name>Гидравлическая система рулевого управления до 150 л.с Sea First</name><price>103126</price><currencyId>RUR</currencyId>
@@ -168895,7 +168752,7 @@ Evinrude: от 65 до 300 л.с.</param>
 Дополнительные порты для подключения второго поста или гидроусилителя на насосе.</param>
 <param name="С регулировкой наклона руля" group="Характеристики">Нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gidravlicheskaya-sistema-rulevogo-upravleniya-do-300-l-s-sea-first-00182025.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">8</quantity>
 </offer>
 <offer id='"00182024"' available="true">
 <name>Гидравлическая система рулевого управления для 2-моторов 200-400 л.с Sea First</name><price>215375</price><currencyId>RUR</currencyId>
@@ -169464,7 +169321,7 @@ Evinrude: от 65 до 150 л.с.</param>
 Дополнительные порты для подключения второго поста или гидроусилителя на насосе.</param>
 <param name="С регулировкой наклона руля" group="Характеристики">Нет</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/gidravlicheskaya-sistema-rulevogo-upravleniya-do-150-l-s-44-3-8-sea-first-00174192.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">6</quantity>
 </offer>
 <offer id='"00173011"' available="true">
 <name>Гидравлическая система рулевого управления для Alpha/Bravo (Non-Power Assist), Sea First</name><price>88108</price><currencyId>RUR</currencyId>
@@ -172830,7 +172687,7 @@ GPS-антенна с кабелем 10 м (разъем SMA)
 <param name="Рабочее напряжение, DC" group="Характеристики">12</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/komplekt-pomyvochnyy-seaflo-12-v-19-7-l-min-70-psi-4-8-bar-00002838.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">30</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">29</quantity>
 </offer>
 <offer id='"00202653"' available="true">
 <name>Помпа осушительная 12 В, 800GPH (3028 л/час) автоматическая, SeaFlo</name><price>6024</price><currencyId>RUR</currencyId>
@@ -172938,28 +172795,12 @@ GPS-антенна с кабелем 10 м (разъем SMA)
 <offer id='"11252167"' available="true">
 <name>Помпа осушительная 12 В, 750GPH 2838,75 л/час), автоматическая, SeaFlo</name><price>3335</price><currencyId>RUR</currencyId>
 <categoryId>136</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fpompa-osushitelnaya-12-v-750gph-2838-75-l-chas-avtomaticheskaya-seaflo_684802.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/cbd88n72kf8mm84dd2z6n8lmkbh65mfl/orig</picture>
 <vendor>SeaFlo</vendor>
 <model>&quot;11252167&quot;</model>
 <description>Помпа осушительная 12 В, 750GPH 2838,75 л/час), автоматическая, SeaFlo. Производительность: 47. Ширина: 83. Длина: 145. Высота подъема жидкости: 2. Вес: 470. Высота: 103. Диаметр патрубка: 19. Ток потребления: 4.66. Предохранитель (рекомендуемый): 5. Бренд: SeaFlo. Производитель: SeaFlo. Страна производителя: Китай. Производительнoсть: 750. Рабочее напряжение, DC: 12. 1. Вес: 600 г</description>
 <param name="articul">&quot;11252167&quot;</param>
-<param name="Производительность" group="Характеристики">47</param>
-<param name="Ширина" group="Характеристики">83</param>
-<param name="Длина" group="Характеристики">145</param>
-<param name="Высота подъема жидкости" group="Характеристики">2</param>
-<param name="Вес" group="Характеристики">470</param>
-<param name="Высота" group="Характеристики">103</param>
-<param name="Диаметр патрубка" group="Характеристики">19</param>
-<param name="Ток потребления" group="Характеристики">4.66</param>
-<param name="Предохранитель (рекомендуемый)" group="Характеристики">5</param>
-<param name="Бренд" group="Информация о производителе">SeaFlo</param>
-<param name="Производитель" group="Информация о производителе">SeaFlo</param>
-<param name="Страна производителя" group="Информация о производителе">Китай</param>
-<param name="Производительнoсть" group="Характеристики">750</param>
-<param name="Рабочее напряжение, DC" group="Характеристики">12</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/pompa-osushitelnaya-12-v-750gph-2838-75-l-chas-avtomaticheskaya-seaflo-11252167.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">10</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"11252165"' available="true">
 <name>Помпа осушительная 12 В, 600GPH (2271 л/час), автоматическая, SeaFlo</name><price>3108</price><currencyId>RUR</currencyId>
@@ -173057,7 +172898,7 @@ GPS-антенна с кабелем 10 м (разъем SMA)
 <param name="Материал крыльчатки" group="Характеристики">пластик</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/pompa-vodopodayuschaya-dlya-umyvalnika-6-3-l-min-12-v-seaflo-00199799.html</param>
 <param name="Тип по конструкции" group="Характеристики">импеллерные</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">4</quantity>
 </offer>
 <offer id='"00198918"' available="true">
 <name>Помпа водоподающая мембранная SeaFlo, 12 В, 11.3 л/мин, 3.8 бар, 7.5 А</name><price>8760</price><currencyId>RUR</currencyId>
@@ -175257,7 +175098,7 @@ Yamaha: 61N-24563-00, 61N-24563-10, 61N-24563-10-00, 61N-2456310-00, 61N2456300,
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kryshka-ventilyacionnaya-93h87h28h0-8-mm-nerzhaveyuschaya-00195967.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">130</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">128</quantity>
 </offer>
 <offer id='"00195966"' available="true">
 <name>Крышка вентиляционная 55х63х13х0,6 мм, нержавеющая Marine Rocket</name><price>118</price><currencyId>RUR</currencyId>
@@ -175277,7 +175118,7 @@ Yamaha: 61N-24563-00, 61N-24563-10, 61N-24563-10-00, 61N-2456310-00, 61N2456300,
 <param name="Бренд" group="Информация о производителе">Marine Rocket</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kryshka-ventilyacionnaya-55h63h13h0-6-mm-nerzhaveyuschaya-00195966.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">73</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">71</quantity>
 </offer>
 <offer id='"00195965"' available="true">
 <name>Крышка вентиляционная 40х45х11.5х0,6 мм, нержавеющая Marine Rocket</name><price>98</price><currencyId>RUR</currencyId>
@@ -175314,7 +175155,7 @@ Yamaha: 61N-24563-00, 61N-24563-10, 61N-24563-10-00, 61N-2456310-00, 61N2456300,
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/reshetka-vozduhozabornika-00183758.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">7</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
 </offer>
 <offer id='"00183757"' available="true">
 <name>Решетка воздухозаборника</name><price>502</price><currencyId>RUR</currencyId>
@@ -177291,7 +177132,7 @@ Yamaha: 61N-24563-00, 61N-24563-10, 61N-24563-10-00, 61N-2456310-00, 61N2456300,
 <param name="Кол-во в зав.упаковке" group="Характеристики">24</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/kryshka-toplivnogo-baka-s-ukazatelem-urovnya-dlya-bakov-c14541-00096323.html</param>
 <param name="Длина штока" group="Характеристики">170</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">46</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">44</quantity>
 </offer>
 <offer id='"00096321"' available="true">
 <name>Крышка топливного бака для баков C14540, C14541</name><price>412</price><currencyId>RUR</currencyId>
@@ -178060,7 +177901,7 @@ XX - 762 мм. Серия: Medium. Обслуживание: Через 10 ча�
 <param name="Длина трапа" group="Характеристики">1100</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">8</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/trap-dlya-naduvnoy-lodki-skladnoy-3-stupeni-00173999.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">42</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">41</quantity>
 </offer>
 <offer id='"00186513"' available="true">
 <name>Держатель съемного транца, 100x37, d20, черный, 4 шт</name><price>654</price><currencyId>RUR</currencyId>
@@ -179870,7 +179711,7 @@ XX - 762 мм. Серия: Medium. Обслуживание: Через 10 ча�
 <param name="Диаметр фильтра" group="Характеристики">94</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">24</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/filtr-toplivnyy-10-mk-vstavka-smennaya-malaya-00041461.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">227</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">221</quantity>
 </offer>
 <offer id='"00040523"' available="true">
 <name>Фильтр топливный 10 мк с креплением и водосборником (малый)</name><price>6566</price><currencyId>RUR</currencyId>
@@ -180804,20 +180645,12 @@ Yamaha: YSC10231200C, YSC14231200C</param>
 <offer id='"11595839"' available="true">
 <name>Фильтр топливный Volvo Penta 28 micron, Recmar</name><price>1197</price><currencyId>RUR</currencyId>
 <categoryId>6</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Ffiltr-toplivnyy-volvo-penta-28-micron-recmar_832622_854905709.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20459843/9kmr6s5wkk8mwbprz7fsb2p7jb4c6x5h/orig</picture>
 <vendor>Recmar</vendor>
 <model>&quot;11595839&quot;</model>
-<description>Фильтр топливный Volvo Penta 28 micron, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Страна производства: Испания. Каталожный номер: Volvo: 855686. Вес: 440 г</description>
+<description>Фильтр топливный Volvo Penta 28 micron, Recmar. Бренд: Recmar. Производитель: Recmar. Страна производителя: Испания. Страна производства: Испания. Каталожный номер: Volvo: 855686. Вес: 3000 г</description>
 <param name="articul">&quot;11595839&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/filtr-toplivnyy-volvo-penta-28-micron-recmar_832622_2871961199.jpg</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/filtr-toplivnyy-volvo-penta-28-micron-recmar_832622_2237439263.jpg</param>
-<param name="Бренд" group="Информация о производителе">Recmar</param>
-<param name="Производитель" group="Информация о производителе">Recmar</param>
-<param name="Страна производителя" group="Информация о производителе">Испания</param>
-<param name="Страна производства" group="Информация о производителе">Испания</param>
-<param name="Каталожный номер" group="Номера в каталоге">Volvo: 855686</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/filtr-toplivnyy-volvo-penta-3-0-4-3-5-0-5-7-8-1-gxi-430-431-432-434-500-501-570-571-572-740-aq205-200-211-225-231-271-311-bb225-231-260-261-recmar-11595839.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">3</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00159456"' available="true">
 <name>Фильтр топливный Volvo Penta (замена 3825133), Omax</name><price>1063</price><currencyId>RUR</currencyId>
@@ -183210,7 +183043,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Производитель" group="Информация о производителе">Scandinavian</param>
 <param name="Страна производителя" group="Информация о производителе">Китай</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/daunrigger-mehanicheskiy-ec-100-00198725.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">22</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">20</quantity>
 </offer>
 <offer id='"00127606"' available="true">
 <name>Счётчик троса для даунриггера CFDR (на замену)</name><price>188</price><currencyId>RUR</currencyId>
@@ -184313,26 +184146,12 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <offer id='"00007740"' available="true">
 <name>Розетка электрическая</name><price>365</price><currencyId>RUR</currencyId>
 <categoryId>55</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Frozetka-elektricheskaya_674385.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/mhfwwnwd5x5hdlx2s4d5g5jpt4c4j9nq/orig</picture>
 <vendor>Youthful</vendor>
 <model>&quot;00007740&quot;</model>
 <description>Розетка электрическая. Материал: пластик. Гарантия производителя: 1 год. Длина: 45. Диаметр: 25. Вес: 16,5. Диаметр отверстия: 13. Бренд: Youthful. Производитель: Youthful. Страна производителя: Тайвань. Страна производства: Тайвань. Ток номинальный: 10. Рабочее напряжение, DC: 12/24. 1. Вес: 30 г</description>
 <param name="articul">&quot;00007740&quot;</param>
-<param name="picture">https://images.1000size.ru/uploads/images/items/max/rozetka-elektricheskaya_674386.jpg</param>
-<param name="Материал" group="Характеристики">пластик</param>
-<param name="Гарантия производителя" group="Гарантия производителя">1 год.</param>
-<param name="Длина" group="Размеры и вес">45</param>
-<param name="Диаметр" group="Размеры и вес">25</param>
-<param name="Вес" group="Размеры и вес">16,5</param>
-<param name="Диаметр отверстия" group="Размеры и вес">13</param>
-<param name="Бренд" group="Информация о производителе">Youthful</param>
-<param name="Производитель" group="Информация о производителе">Youthful</param>
-<param name="Страна производителя" group="Информация о производителе">Тайвань</param>
-<param name="Страна производства" group="Информация о производителе">Тайвань</param>
-<param name="Ток номинальный" group="Характеристики">10</param>
-<param name="Рабочее напряжение, DC" group="Характеристики">12/24</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00202994"' available="true">
 <name>Горн туманный</name><price>1318</price><currencyId>RUR</currencyId>
@@ -184460,7 +184279,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Частота" group="Характеристики">400 Гц</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/signal-zvukovoy-elektricheskiy-marco-smile-sm1-12-v-belyy-00181404.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">44</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">43</quantity>
 </offer>
 <offer id='"00181400"' available="true">
 <name>Сигнал звуковой электрический Marco Shark SK1, 12 В, белый</name><price>4637</price><currencyId>RUR</currencyId>
@@ -186083,7 +185902,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Диаметр ниппеля" group="Характеристики">13</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">20</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/shtucer-toplivnyy-v-bak-suzuki-adapter-metall-od-13mm-sovmestim-s-c14535-29515.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">261</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">256</quantity>
 </offer>
 <offer id='"27878"' available="true">
 <name>Переходник топливный Yamaha (коннектор;пластик;ID:8.5mm;3/8), совместим с C14510</name><price>378</price><currencyId>RUR</currencyId>
@@ -186277,7 +186096,7 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <param name="Сопротивление датчика" group="Характеристики">0-190</param>
 <param name="Объём бака" group="Характеристики">120</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-120-l-stacionarnyy-00196008.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">29</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">30</quantity>
 </offer>
 <offer id='"00196007"' available="true">
 <name>Бак топливный 90 л стационарный</name><price>14807</price><currencyId>RUR</currencyId>
@@ -186396,29 +186215,12 @@ Yamaha: 697-44352-00, 6974435200, 697443520000, 6H3-44352-00, 6H3-44352-00-00, 6
 <offer id='"00175857"' available="true">
 <name>Бак топливный ERCOLE 55 л стационарный 65х35х30 см, Nuova Rade</name><price>19858</price><currencyId>RUR</currencyId>
 <categoryId>39</categoryId>
-<picture>https://wsrv.nl/?url=https%3A%2F%2Fimages.1000size.ru%2Fuploads%2Fimages%2Fitems%2Fmax%2Fbak-toplivnyy-ercole-55-l-stacionarnyy-0-65h0-35h0-3-m-nuova-rade_685251.jpg&amp;w=1200&amp;h=1200&amp;fit=contain&amp;bg=white&amp;output=jpg&amp;q=90</picture>
+<picture>https://avatars.mds.yandex.net/get-yastore/20412565/9pttgpl7n9kxwpgdcc4jh67sbjd5cghj/orig</picture>
 <vendor>Nuova Rade</vendor>
 <model>&quot;00175857&quot;</model>
 <description>Бак топливный ERCOLE 55 л стационарный 65х35х30 см, Nuova Rade. Размеры: 65х35х30. Ширина: 350. Длина: 650. Материал: полиэтилен. Высота: 300. Цвет: черный. Тип жидкости: бензин. Бренд: Nuova Rade. Производитель: Nuova Rade. Страна производителя: Италия. Страна производства: Италия. Топливный штуцер: 8. Заливная горловина: Ø 50. 1. Высота датчика уровня (рекомендуемая): 250. Объём бака: 55. Вес: 6060 г</description>
 <param name="articul">&quot;00175857&quot;</param>
-<param name="Размеры" group="Характеристики">65х35х30</param>
-<param name="Ширина" group="Характеристики">350</param>
-<param name="Длина" group="Характеристики">650</param>
-<param name="Материал" group="Характеристики">полиэтилен</param>
-<param name="Высота" group="Характеристики">300</param>
-<param name="Цвет" group="Характеристики">черный</param>
-<param name="Тип жидкости" group="Характеристики">бензин</param>
-<param name="Бренд" group="Информация о производителе">Nuova Rade</param>
-<param name="Производитель" group="Информация о производителе">Nuova Rade</param>
-<param name="Страна производителя" group="Информация о производителе">Италия</param>
-<param name="Страна производства" group="Информация о производителе">Италия</param>
-<param name="Топливный штуцер" group="Характеристики">Ø 8</param>
-<param name="Заливная горловина" group="Характеристики">Ø 50</param>
-<param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
-<param name="Высота датчика уровня (рекомендуемая)" group="Характеристики">250</param>
-<param name="Объём бака" group="Характеристики">55</param>
-<param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/bak-toplivnyy-ercole-55-l-stacionarnyy-0-65h0-35h0-3-m-nuova-rade-00175857.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">5</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">0</quantity>
 </offer>
 <offer id='"00178812"' available="true">
 <name>Рычаг газа ДУ Y701, левый</name><price>520</price><currencyId>RUR</currencyId>
@@ -197650,7 +197452,7 @@ THICK - толстые лопасти. Материал: алюминий. Ко�
 Пример:
 Гребной винт с шагом 500 мм (20 дюймов) при каждом полном обороте должен был бы передвигать судно на 0,5 м при условии отсутствия скольжения (то есть если бы винт ввинчивался в воду, как в твердую среду). Но поскольку винт отбрасывает воду назад, истинное перемещение судна будет меньше.</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/vint-grebnoy-suzuki-df8a-9-9a-dt9-9-15-3x9-1-4x11r-baeksan-00093886.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">2</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">1</quantity>
 </offer>
 <offer id='"00093885"' available="true">
 <name>Винт гребной Suzuki DF8A-9.9A/DT9.9-15;3x9-1/4x9R, BaekSan</name><price>6309</price><currencyId>RUR</currencyId>
@@ -198961,7 +198763,7 @@ THICK - толстые лопасти. Материал: алюминий. Ко�
 <param name="Страна производства" group="Информация о производителе">Китай</param>
 <param name="Кол-во в зав.упаковке" group="Характеристики">1</param>
 <param name="КУПИТЬ ДЕШЕВЛЕ" group="Выгодный вариант">&quot;ПЕРЕЙТИ НА ПРЕДЗАКАЗ&quot;:https://predzakaz.1000size.ru/razem-vodosbrosa-uglovoy-plastikovyy-s-kryshkoy-iz-nerzhaveyuschey-stali-pod-shlang-16-mm-chernyy-00185170.html</param>
-<quantity location="Основной склад">0</quantity><quantity location="Владивосток">18</quantity>
+<quantity location="Основной склад">0</quantity><quantity location="Владивосток">15</quantity>
 </offer>
 <offer id='"00185169"' available="true">
 <name>Разъем водосброса пластиковый с крышкой из нержавеющей стали под шланг 25,4 мм, черный</name><price>561</price><currencyId>RUR</currencyId>
